@@ -6,7 +6,7 @@ This worker has Bash/Read/Edit tools, but no `skill_workshop` tool. The availabl
 `openclaw skills workshop` CLI supports list/show/changes/archive/restore only,
 not a proposal/create/apply operation. Raw editing would bypass the expressly
 required ownership workflow. Brian explicitly authorized this policy correction
-in Slack message `1796406241.038269`, in thread `1796398431.858219`, channel
+in Slack messages `1796406241.038269` and `1796407030.577239`, in thread `1796398431.858219`, channel
 `C0AMSAUV3UZ`.
 
 Parent: use **skill_workshop** to propose/apply the changes below to
@@ -53,15 +53,24 @@ In `references/response-verification.md`, insert this section immediately after
 > URLs, release versions, displayed hashes/checksums and artifact identities;
 > complete remaining-byte equality is mandatory.
 >
-> Compare every locale's full content and relevant assets with actual current
-> dash.dev routes, not just download-section text or external links. Validate
-> canonical/og URLs, locale nav and language switchers, real wallet images,
-> dependencies, no staging leaks and upstream artifacts/signatures. Only
-> expected host/transport differences are permitted; report browser limits
-> separately. Any other difference visible in preflight means no writes.
-> After partial publication stop further promotion, report exact partial
-> state and use each environment's own verified backup for safe scoped
-> rollback without expanding scope. Never change nginx/Cloudflare config.
+> Keep TWO DISTINCT comparisons: (1) FULL served pages versus supplied ZIP,
+> allowing only the established nginx filter and exact pinned Cloudflare script
+> (plus necessary authorized host handling). Every other difference, including
+> menus/footer, URLs, version and hashes, stops publication. Never remove page
+> regions here. (2) MAIN PAGE CONTENT ONLY versus actual current dash.dev locale
+> counterparts: release version/date, all main text, all download/signature links
+> and images. Exclude site-specific headers/footers/menus ONLY for dash.dev parity;
+> Calendar, Event Chats and other dash.dev menu differences are expected. Preserve
+> the ZIP's dash.org header/footer. Use compare_download_main.py independently of
+> the strict response verifier; validate boundaries and explicit image mappings,
+> actual locale routes and image bytes/decoded content separately.
+>
+> Validate canonical/og URLs and locale switchers against dash.org, all required
+> assets/real wallet images, no staging leaks and upstream artifacts/signatures.
+> Report browser limits separately. Any unapproved served difference or main-content
+> mismatch visible in preflight means no writes. After partial publication stop
+> promotion, report exact partial state and use each environment's own verified
+> backup for scoped rollback. Never change nginx/Cloudflare configuration.
 >
 > Brian explicitly approved this narrow converted-download rule in Slack
 > `1796406241.038269`. It supersedes today's hostname-only interpretation,
@@ -84,9 +93,10 @@ pages`, add:
 > Cloudflare injection on 2026-12-04. Keep source/at-rest hashes and staging/
 > image checks exact. This narrow default supersedes hostname-only response
 > checks for converted downloads only; it does not relax other page contracts
-> or authorize configuration changes. Compare full content against actual
-> dash.dev routes; any other mismatch stops publication before writes when
-> visible in preflight.
+> or authorize configuration changes. Compare MAIN content against actual
+> dash.dev locale routes; exclude site-specific headers/footers/menus ONLY there.
+> FULL served-vs-ZIP comparison retains every region. Any unapproved served or
+> main-content difference stops publication before writes when visible in preflight.
 
 ## Evidence supporting application
 
@@ -100,6 +110,7 @@ pages`, add:
   preflight passes 46/46 file/response checks under the appropriate profiles.
 - Focused tests reject changes to download URL, signature URL, version, checksum,
   unrelated text, Cloudflare fixed body/placement/count, and nginx contexts.
-- Full-content dash.dev parity fails independently in all 21 supplied locales;
-  publication remains stopped, with no canonical/staging/live writes. Do not
-  use this policy update as permission to ignore those navigation differences.
+- Brian corrected the dash.dev acceptance scope at Slack `1796407030.577239`
+  (11:57 CST): exclude site-specific navigation only for main-content parity.
+  The continuation receipt records all 21 locale main-content checks and the
+  actual publication state. This correction does not relax FULL served-vs-ZIP checks.
