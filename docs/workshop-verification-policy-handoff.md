@@ -15,6 +15,9 @@ Report the proposal/application id and read back the durable procedure. Do not
 claim that the workspace default has changed until application succeeds. The
 repository implementation/docs/tests are independently delivered by this PR.
 
+A ready unified diff is [wp-static-site-deploy-workshop.patch](wp-static-site-deploy-workshop.patch).
+Apply it through **skill_workshop**, not a raw patch command against managed files.
+
 ## Exact proposed reference addition
 
 In `references/response-verification.md`, insert this section immediately after

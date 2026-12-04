@@ -1,0 +1,422 @@
+{
+  "canonical": [
+    {
+      "path": "ar/downloads/index.html",
+      "present": true,
+      "size": 199817,
+      "sha256": "09c85dd3d9623ce8bd22a6c3c2baa5c67d084748d5d3123839fc536392fd8226"
+    },
+    {
+      "path": "de/downloads/index.html",
+      "present": true,
+      "size": 194907,
+      "sha256": "57ee533f122eaae9b389b940bd540304d6907ecb1d588fae0622f79abbe2e9cb"
+    },
+    {
+      "path": "download/index.html",
+      "present": true,
+      "size": 193752,
+      "sha256": "2a5a0e56909dffe53b6f72ecdcba1555f3b1e08bd2dc7d3668b1b72592b12c16"
+    },
+    {
+      "path": "el/downloads/index.html",
+      "present": true,
+      "size": 207055,
+      "sha256": "92aff34f3720257135d4f55a62912219f9f9bbdf98750073f159eda345289a52"
+    },
+    {
+      "path": "es/descargas/index.html",
+      "present": true,
+      "size": 195268,
+      "sha256": "c0d6cf7e08a45c0150970438618454914bb97c326aca8baedf591df21f035942"
+    },
+    {
+      "path": "fa/downloads/index.html",
+      "present": true,
+      "size": 204797,
+      "sha256": "552b345ae6cc148bed36c30735211c4fd36c284fc5c49209b7d01efad6f6ad56"
+    },
+    {
+      "path": "fil/mga-download/index.html",
+      "present": true,
+      "size": 198004,
+      "sha256": "dcfae6bfffbc856058647bf266f3f761b5732a4bde597e541aa558a3b8fdf1e8"
+    },
+    {
+      "path": "fr/telechargements/index.html",
+      "present": true,
+      "size": 196273,
+      "sha256": "1f6b153c8b308d1c485685fde139ee866b978b3aaac9edca929bb1ea9e20e522"
+    },
+    {
+      "path": "it/downloads/index.html",
+      "present": true,
+      "size": 193816,
+      "sha256": "a7d06798a0c6e14e3181135a81cf4d67b8ad37333718cac0132cf0a4f4eea3ac"
+    },
+    {
+      "path": "ja/downloads/index.html",
+      "present": true,
+      "size": 199610,
+      "sha256": "e5ca726c0662545756f99df013b0cc7c6f0372222afbf081ba2ca1712ee7aa51"
+    },
+    {
+      "path": "ko/downloads/index.html",
+      "present": true,
+      "size": 196270,
+      "sha256": "85aabfaba51711fab502a886d70f65edd0dc164677e212799bdec8d6ae02493c"
+    },
+    {
+      "path": "nl/downloads/index.html",
+      "present": true,
+      "size": 193796,
+      "sha256": "3e31e131d0d4709aebddf8ae3afe74aabd90cd8fcdda81ea84e405c551c6b1a1"
+    },
+    {
+      "path": "pl/pliki-do-pobrania/index.html",
+      "present": true,
+      "size": 196518,
+      "sha256": "f0e09143ea26e602f8c921531ab32fb8b5592f82c041fd1065abbad2239c9ccf"
+    },
+    {
+      "path": "pt-br/downloads/index.html",
+      "present": true,
+      "size": 194795,
+      "sha256": "dd59a419a9a91bec58e4f6a293467426dd7e27dc7cffb16a0ccc48efe43a7298"
+    },
+    {
+      "path": "ru/download/index.html",
+      "present": true,
+      "size": 207529,
+      "sha256": "12ad9544f947d37c0b39ace348fb75553bd16cbadf9619f498744e5766440aed"
+    },
+    {
+      "path": "th/downloads/index.html",
+      "present": true,
+      "size": 210507,
+      "sha256": "2fcb7f0dd8942de8d67e351e30fa54f3d7dfa4069169e392faf3c5d2724e2c95"
+    },
+    {
+      "path": "tr/indirmeler/index.html",
+      "present": true,
+      "size": 196696,
+      "sha256": "57130ab655c32d219ce81431554bc4f8a8360bb2c4c836315cfd07c5325997a7"
+    },
+    {
+      "path": "uk/завантаження/index.html",
+      "present": true,
+      "size": 206040,
+      "sha256": "a56f232416a9336745d014ae7fe99b8021ba7e8535434ebd70a25b32ad1833c6"
+    },
+    {
+      "path": "vi/tai-xuong/index.html",
+      "present": true,
+      "size": 198911,
+      "sha256": "2e57b440c9faec1e6760068b900c62a73953b6e687f1188c6b3e143485ee7237"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+      "present": true,
+      "size": 16248,
+      "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+      "present": true,
+      "size": 39468,
+      "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8"
+    },
+    {
+      "path": "zh-hans/downloads/index.html",
+      "present": true,
+      "size": 193691,
+      "sha256": "1346fca276c69aaed9041e5873654523416ec6e1c5288afedecac9a255ed58cf"
+    },
+    {
+      "path": "zh-hant/downloads/index.html",
+      "present": true,
+      "size": 192366,
+      "sha256": "432684ed4a257c60422e26f71a1644f073c5930f75b2336dcebdc253e0548e12"
+    }
+  ],
+  "staging": [
+    {
+      "path": "ar/downloads/index.html",
+      "present": true,
+      "size": 199817,
+      "sha256": "09c85dd3d9623ce8bd22a6c3c2baa5c67d084748d5d3123839fc536392fd8226"
+    },
+    {
+      "path": "de/downloads/index.html",
+      "present": true,
+      "size": 194907,
+      "sha256": "57ee533f122eaae9b389b940bd540304d6907ecb1d588fae0622f79abbe2e9cb"
+    },
+    {
+      "path": "download/index.html",
+      "present": true,
+      "size": 193752,
+      "sha256": "2a5a0e56909dffe53b6f72ecdcba1555f3b1e08bd2dc7d3668b1b72592b12c16"
+    },
+    {
+      "path": "el/downloads/index.html",
+      "present": true,
+      "size": 207055,
+      "sha256": "92aff34f3720257135d4f55a62912219f9f9bbdf98750073f159eda345289a52"
+    },
+    {
+      "path": "es/descargas/index.html",
+      "present": true,
+      "size": 195268,
+      "sha256": "c0d6cf7e08a45c0150970438618454914bb97c326aca8baedf591df21f035942"
+    },
+    {
+      "path": "fa/downloads/index.html",
+      "present": true,
+      "size": 204797,
+      "sha256": "552b345ae6cc148bed36c30735211c4fd36c284fc5c49209b7d01efad6f6ad56"
+    },
+    {
+      "path": "fil/mga-download/index.html",
+      "present": true,
+      "size": 198004,
+      "sha256": "dcfae6bfffbc856058647bf266f3f761b5732a4bde597e541aa558a3b8fdf1e8"
+    },
+    {
+      "path": "fr/telechargements/index.html",
+      "present": true,
+      "size": 196273,
+      "sha256": "1f6b153c8b308d1c485685fde139ee866b978b3aaac9edca929bb1ea9e20e522"
+    },
+    {
+      "path": "it/downloads/index.html",
+      "present": true,
+      "size": 193816,
+      "sha256": "a7d06798a0c6e14e3181135a81cf4d67b8ad37333718cac0132cf0a4f4eea3ac"
+    },
+    {
+      "path": "ja/downloads/index.html",
+      "present": true,
+      "size": 199610,
+      "sha256": "e5ca726c0662545756f99df013b0cc7c6f0372222afbf081ba2ca1712ee7aa51"
+    },
+    {
+      "path": "ko/downloads/index.html",
+      "present": true,
+      "size": 196270,
+      "sha256": "85aabfaba51711fab502a886d70f65edd0dc164677e212799bdec8d6ae02493c"
+    },
+    {
+      "path": "nl/downloads/index.html",
+      "present": true,
+      "size": 193796,
+      "sha256": "3e31e131d0d4709aebddf8ae3afe74aabd90cd8fcdda81ea84e405c551c6b1a1"
+    },
+    {
+      "path": "pl/pliki-do-pobrania/index.html",
+      "present": true,
+      "size": 196518,
+      "sha256": "f0e09143ea26e602f8c921531ab32fb8b5592f82c041fd1065abbad2239c9ccf"
+    },
+    {
+      "path": "pt-br/downloads/index.html",
+      "present": true,
+      "size": 194795,
+      "sha256": "dd59a419a9a91bec58e4f6a293467426dd7e27dc7cffb16a0ccc48efe43a7298"
+    },
+    {
+      "path": "ru/download/index.html",
+      "present": true,
+      "size": 207529,
+      "sha256": "12ad9544f947d37c0b39ace348fb75553bd16cbadf9619f498744e5766440aed"
+    },
+    {
+      "path": "th/downloads/index.html",
+      "present": true,
+      "size": 210507,
+      "sha256": "2fcb7f0dd8942de8d67e351e30fa54f3d7dfa4069169e392faf3c5d2724e2c95"
+    },
+    {
+      "path": "tr/indirmeler/index.html",
+      "present": true,
+      "size": 196696,
+      "sha256": "57130ab655c32d219ce81431554bc4f8a8360bb2c4c836315cfd07c5325997a7"
+    },
+    {
+      "path": "uk/завантаження/index.html",
+      "present": true,
+      "size": 206040,
+      "sha256": "a56f232416a9336745d014ae7fe99b8021ba7e8535434ebd70a25b32ad1833c6"
+    },
+    {
+      "path": "vi/tai-xuong/index.html",
+      "present": true,
+      "size": 198911,
+      "sha256": "2e57b440c9faec1e6760068b900c62a73953b6e687f1188c6b3e143485ee7237"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+      "present": true,
+      "size": 16248,
+      "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+      "present": true,
+      "size": 39468,
+      "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8"
+    },
+    {
+      "path": "zh-hans/downloads/index.html",
+      "present": true,
+      "size": 193691,
+      "sha256": "1346fca276c69aaed9041e5873654523416ec6e1c5288afedecac9a255ed58cf"
+    },
+    {
+      "path": "zh-hant/downloads/index.html",
+      "present": true,
+      "size": 192366,
+      "sha256": "432684ed4a257c60422e26f71a1644f073c5930f75b2336dcebdc253e0548e12"
+    }
+  ],
+  "live": [
+    {
+      "path": "ar/downloads/index.html",
+      "present": true,
+      "size": 199817,
+      "sha256": "9d1a5922acbf6f77998be83896d0da1bdd474a045853d00811021bff32917256"
+    },
+    {
+      "path": "de/downloads/index.html",
+      "present": true,
+      "size": 194907,
+      "sha256": "6798b92a42437d00cb5ad98e0d0073b29a5c49af4fdc0fc6663bae9a8045faff"
+    },
+    {
+      "path": "download/index.html",
+      "present": true,
+      "size": 193752,
+      "sha256": "649c69fed557a214bd78189712bb635ffd82a3c4233fd26a3f22112a228921ad"
+    },
+    {
+      "path": "el/downloads/index.html",
+      "present": true,
+      "size": 207055,
+      "sha256": "6ed0d4a6b1be1f3afcb670186ba93c181cbe63307787903ea5bd4a351d186044"
+    },
+    {
+      "path": "es/descargas/index.html",
+      "present": true,
+      "size": 195268,
+      "sha256": "953e3eb3b29ec6744e7e490a41c19b022311e07e94bb75fbad1677c36e463cdc"
+    },
+    {
+      "path": "fa/downloads/index.html",
+      "present": true,
+      "size": 204797,
+      "sha256": "25c8c0f12fd558b36f7b2ebb19bc6e588cb19f03279d4a240e2680a4edb53290"
+    },
+    {
+      "path": "fil/mga-download/index.html",
+      "present": true,
+      "size": 198004,
+      "sha256": "6efcfafaafa4816a206f68a52b226541828e988f5b687628ec1a929931ce0f14"
+    },
+    {
+      "path": "fr/telechargements/index.html",
+      "present": true,
+      "size": 196273,
+      "sha256": "cdccc9c9790243ac695068603aa0af9ff70a0890b7acfc54808aaff27e5c8411"
+    },
+    {
+      "path": "it/downloads/index.html",
+      "present": true,
+      "size": 193816,
+      "sha256": "ed86ae38e92522016a898738e1aee6365a52f32b4fa25eaca104108bd087f832"
+    },
+    {
+      "path": "ja/downloads/index.html",
+      "present": true,
+      "size": 199610,
+      "sha256": "558c7d6c207d819af346ce285e2193bbfd8ebdda46308b73eeb5dcae5ee5f61e"
+    },
+    {
+      "path": "ko/downloads/index.html",
+      "present": true,
+      "size": 196270,
+      "sha256": "d64f91eae0f0dc6402300fcb01f86e5515553a4b8638a5a1a8f8493ecda7e6b2"
+    },
+    {
+      "path": "nl/downloads/index.html",
+      "present": true,
+      "size": 193796,
+      "sha256": "6430cb84ff3c6cc49a6e43910333d719fff34b0525a530894c28fdc800b06828"
+    },
+    {
+      "path": "pl/pliki-do-pobrania/index.html",
+      "present": true,
+      "size": 196518,
+      "sha256": "0702e98a69a92de4790091b268c5ecb08b9713a477cc1a3a73078d50fd5d91af"
+    },
+    {
+      "path": "pt-br/downloads/index.html",
+      "present": true,
+      "size": 194795,
+      "sha256": "1a37a96f69ad9aa7e9c2768a7d31b4857b74cfc3358fe0e666e08f9f3949c0f2"
+    },
+    {
+      "path": "ru/download/index.html",
+      "present": true,
+      "size": 207529,
+      "sha256": "cc41dc5d6de03f52bdb26cddffa87a052c65bb928428383a010343758be29f56"
+    },
+    {
+      "path": "th/downloads/index.html",
+      "present": true,
+      "size": 210507,
+      "sha256": "dae4ebecf8bc048c28ecdb558b784b10a4e4586d969e202d66f3739d635a6ab2"
+    },
+    {
+      "path": "tr/indirmeler/index.html",
+      "present": true,
+      "size": 196696,
+      "sha256": "5b16ccfdf61ee85e24268a0077d2e1a67b8b55cb9b6fd67755804dfd65ae4f2d"
+    },
+    {
+      "path": "uk/завантаження/index.html",
+      "present": true,
+      "size": 206040,
+      "sha256": "b82a6851d6bd58682674fd992b86118ae234ac3760d8645f447ec9a7bd0a04dd"
+    },
+    {
+      "path": "vi/tai-xuong/index.html",
+      "present": true,
+      "size": 198911,
+      "sha256": "d434ee3ea003c721bb728fc1390bac42976cfc31fa130a2628c4dc5b7a45f08c"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+      "present": true,
+      "size": 16248,
+      "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f"
+    },
+    {
+      "path": "wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+      "present": true,
+      "size": 39468,
+      "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8"
+    },
+    {
+      "path": "zh-hans/downloads/index.html",
+      "present": true,
+      "size": 193691,
+      "sha256": "288c2f9be11cb1bfdc362bd895c48b3757a09a92d606bf2034004b6d2acb4b53"
+    },
+    {
+      "path": "zh-hant/downloads/index.html",
+      "present": true,
+      "size": 192366,
+      "sha256": "0fb40e3e228722190cfa66ad4bafc4d171dd44465c2877415da49bb37f98ea8f"
+    }
+  ]
+}

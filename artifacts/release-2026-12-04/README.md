@@ -1,3 +1,6 @@
+> **Historical preflight only.** Brian corrected the dash.dev menu acceptance rule at 11:57 CST.
+> Publication subsequently completed; see the [continuation receipt](../release-2026-12-04-continuation/README.md).
+
 # December 4 converted-download preflight — publication stopped before writes
 
 Brian lifted the publication hold and approved the v24.0.3 response policy at

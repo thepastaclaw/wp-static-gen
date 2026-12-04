@@ -1,0 +1,14 @@
+{
+  "canonical": {
+    "unchanged_files": 2,
+    "inventory_sha256": "336e6ff0577928325d3bab4e124da5da4b8137ec16ab935e3962cee0e04635aa"
+  },
+  "staging": {
+    "unchanged_files": 6162,
+    "inventory_sha256": "9f2f1fd914e595b9d1acebe9ccf26e433de454104713afb34551ef01b0393117"
+  },
+  "live": {
+    "unchanged_files": 6197,
+    "inventory_sha256": "a98d6f4f80187bc9da0c9471f35e8fb9b09566e72897b3ff28dcc09e57f5acf2"
+  }
+}

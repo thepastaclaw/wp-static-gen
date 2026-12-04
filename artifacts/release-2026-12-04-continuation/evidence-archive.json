@@ -1,0 +1,6 @@
+{
+  "remote_path": "/root/backups/download-v24.0.5-cj-20261204-175757-e061/evidence.tar.gz",
+  "sha256": "f0822f8bb4a8b54d72594b9ddb102b0188d11280b51e04769076b715513ea5e4",
+  "size": 12200489,
+  "contents": "Raw served/dash.dev/dependency bodies and headers, full inventories, snapshots, verification scripts/results and candidate files. Full upstream binary bodies retained locally; their verified digests/sizes and response headers are archived."
+}

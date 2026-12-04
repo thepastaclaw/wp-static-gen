@@ -1,0 +1,76 @@
+--- a/references/response-verification.md
++++ b/references/response-verification.md
+@@ -1,0 +2,58 @@
++
++## Default for authorized converted download releases (Brian, 2026-12-04)
++
++For owner-supplied dash.dev-converted download HTML, use the v24.0.3
++served-response rule by default, not hostname-only equality. Canonical,
++staging, repository and live filesystem bytes must remain exactly the
++approved source (with only an explicitly necessary staging-to-live host
++rewrite in a separate live candidate). Never regenerate these pages from WP.
++
++Recheck current nginx configuration and effective behavior read-only. Permit
++only `sub_filter_once off; sub_filter "index.html" "";` with the established
++nine removals in one Yoast JSON-LD block: `@id` #website (2), `item` (1),
++`url` (2), `@id` #organization (2), `@id` #/schema/logo/image/ (2). Zero
++substitutions is valid for historical source with no triggers. A different
++trigger context/count or config is a stop condition, not permission to
++change source or nginx.
++
++In saved response comparison copies only, account for at most one complete
++fixed Cloudflare script from the retained v24.0.3 template in
++`tools/cloudflare-v24.0.3-template.html` in wp-static-gen. Only request ray
++and encoded timestamp may vary; both ray occurrences must agree. Verify
++the established document-suffix placement. Require one occurrence when
++present; accept zero only when the response equals the expected body with
++no injection. Never strip arbitrary scripts, HTML, URLs or whitespace.
++
++Use `python3 tools/verify_converted_download.py SOURCE RESPONSE` from the
++reviewed repository revision. The converted-download live profile is the
++default. Use `--profile exact` for staging, supplied images, unrelated pages
++and explicit exact-byte contracts. Opt into `--rewrite-staging-host` only
++when needed. Retain raw bodies, headers/status/final URL, raw/comparison
++hashes and exact differences. Independently verify all download/signature
++URLs, release versions, displayed hashes/checksums and artifact identities;
++complete remaining-byte equality is mandatory.
++
++Keep TWO DISTINCT comparisons: (1) FULL served pages versus supplied ZIP,
++allowing only the established nginx filter and exact pinned Cloudflare script
++(plus necessary authorized host handling). Every other difference, including
++menus/footer, URLs, version and hashes, stops publication. Never remove page
++regions here. (2) MAIN PAGE CONTENT ONLY versus actual current dash.dev locale
++counterparts: release version/date, all main text, all download/signature links
++and images. Exclude site-specific headers/footers/menus ONLY for dash.dev parity;
++Calendar, Event Chats and other dash.dev menu differences are expected. Preserve
++the ZIP's dash.org header/footer. Use compare_download_main.py independently of
++the strict response verifier; validate boundaries and explicit image mappings,
++actual locale routes and image bytes/decoded content separately.
++
++Validate canonical/og URLs and locale switchers against dash.org, all required
++assets/real wallet images, no staging leaks and upstream artifacts/signatures.
++Report browser limits separately. Any unapproved served difference or main-content
++mismatch visible in preflight means no writes. After partial publication stop
++promotion, report exact partial state and use each environment's own verified
++backup for scoped rollback. Never change nginx/Cloudflare configuration.
++
++Brian explicitly approved this narrow converted-download rule in Slack
++`1796406241.038269`. It supersedes today's hostname-only interpretation,
++not unrelated exact-file requirements or a subsequent explicitly stricter
++user criterion. An explained transformation is not automatically accepted
++outside this specifically authorized default.
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -41,0 +42,12 @@
++For authorized owner-supplied converted **download** releases, use the
++default v24.0.3 served-response policy in
++[response verification](references/response-verification.md#default-for-authorized-converted-download-releases-brian-2026-12-04).
++Brian authorized the established nginx metadata filter plus the exact known
++Cloudflare injection on 2026-12-04. Keep source/at-rest hashes and staging/
++image checks exact. This narrow default supersedes hostname-only response
++checks for converted downloads only; it does not relax other page contracts
++or authorize configuration changes. Compare MAIN content against actual
++dash.dev locale routes; exclude site-specific headers/footers/menus ONLY there.
++FULL served-vs-ZIP comparison retains every region. Any unapproved served or
++main-content difference stops publication before writes when visible in preflight.
++

@@ -1,0 +1,338 @@
+[
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "09c85dd3d9623ce8bd22a6c3c2baa5c67d084748d5d3123839fc536392fd8226",
+    "dashdev_sha256": "3245be31c9db8becb3997c96d3bfbbd592c3de80156b04e25f6f17aae49ba840",
+    "changed_fields": [],
+    "path": "ar/downloads/index.html",
+    "dashdev_url": "https://dash.dev/ar/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "2e73a1c82fa5485a3bf8acf019d75b629375acc57ad568b2352c1610e96b287e"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "57ee533f122eaae9b389b940bd540304d6907ecb1d588fae0622f79abbe2e9cb",
+    "dashdev_sha256": "c9e68df6f55b5b4252741898828b0c7ae9fe2b0a042ba4040dfbc4a46783b3b2",
+    "changed_fields": [],
+    "path": "de/downloads/index.html",
+    "dashdev_url": "https://dash.dev/de/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "21fec8a62225622d54c27262cec4e07538cbfd088b7dd287e9c0f571e910a6eb"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "2a5a0e56909dffe53b6f72ecdcba1555f3b1e08bd2dc7d3668b1b72592b12c16",
+    "dashdev_sha256": "2349c4a37fe2f0fb5c6f8198aecbe2b8372b8fade0f86f0b18779b676b8fd884",
+    "changed_fields": [],
+    "path": "download/index.html",
+    "dashdev_url": "https://dash.dev/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "ff91371561bdcc203e1bce28e686aa7c4e314ac1937bf2f19b20589879a55cf0"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "92aff34f3720257135d4f55a62912219f9f9bbdf98750073f159eda345289a52",
+    "dashdev_sha256": "cbf4a0000fdba7c25ac79c67c85e64547a5f816d298fb5e626560e05f6ba1cf8",
+    "changed_fields": [],
+    "path": "el/downloads/index.html",
+    "dashdev_url": "https://dash.dev/el/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "13f3af446cae47846e5f95f00f2167e224877eaa5fa4969dff54583c15eeff08"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "c0d6cf7e08a45c0150970438618454914bb97c326aca8baedf591df21f035942",
+    "dashdev_sha256": "3947001f266fac76cf28f031fa4ef3cc9f8b8b0858feffc416149138249affac",
+    "changed_fields": [],
+    "path": "es/descargas/index.html",
+    "dashdev_url": "https://dash.dev/es/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "4fbdb33dc95d3bfb781ed239baaef904cbf24b5954147100f585ced5ef88690e"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "552b345ae6cc148bed36c30735211c4fd36c284fc5c49209b7d01efad6f6ad56",
+    "dashdev_sha256": "2b7ee5d3c7c05bde0547b564d779fd7a8d1e51643d19867a8770e46ef82cb143",
+    "changed_fields": [],
+    "path": "fa/downloads/index.html",
+    "dashdev_url": "https://dash.dev/fa/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "d2a3a4f0e4c6fef266a68a089ed2750b56ab0460757fb591d0fa269907019c97"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "dcfae6bfffbc856058647bf266f3f761b5732a4bde597e541aa558a3b8fdf1e8",
+    "dashdev_sha256": "f5c46b5ee07dafd363692fee92add79e3b9a0cdc5cde3cbf2578bfaf087433f2",
+    "changed_fields": [],
+    "path": "fil/mga-download/index.html",
+    "dashdev_url": "https://dash.dev/fil/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "e4fecfa2c7679dde8c76dca06585a17c1635c95543498fd827591af33bf509d5"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "1f6b153c8b308d1c485685fde139ee866b978b3aaac9edca929bb1ea9e20e522",
+    "dashdev_sha256": "305e18a00b4010a6a1d6adbad3111bb8818450b255f25e14baa1d2a86e922c82",
+    "changed_fields": [],
+    "path": "fr/telechargements/index.html",
+    "dashdev_url": "https://dash.dev/fr/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "a97fc0631be57ff4e0b56faf95f55ba5e4ee9b218d28e502a1c1224b632d7516"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "a7d06798a0c6e14e3181135a81cf4d67b8ad37333718cac0132cf0a4f4eea3ac",
+    "dashdev_sha256": "c300b5c37cad9b9e62312b511a44fc906e5467f9ac1847736eee019fc86081d2",
+    "changed_fields": [],
+    "path": "it/downloads/index.html",
+    "dashdev_url": "https://dash.dev/it/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "1f18cc499ddb7221dbf86eb17635c6eddd8ee655dd959adfc353f5d44682a00a"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "e5ca726c0662545756f99df013b0cc7c6f0372222afbf081ba2ca1712ee7aa51",
+    "dashdev_sha256": "4bb19630de71a857147aeb0479bf57a0d5f1ec44a5802a60b25f4b5e01e9f104",
+    "changed_fields": [],
+    "path": "ja/downloads/index.html",
+    "dashdev_url": "https://dash.dev/ja/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "1ecaf3eed3b3f33c4e23ce54f247929677fafbdd975d93d7b5b5bbf39d36ba9c"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "85aabfaba51711fab502a886d70f65edd0dc164677e212799bdec8d6ae02493c",
+    "dashdev_sha256": "c0a2884006bda24b953d1fb5f552567a67acf2b56f05398eaa59f38cce82a60f",
+    "changed_fields": [],
+    "path": "ko/downloads/index.html",
+    "dashdev_url": "https://dash.dev/ko/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "216d9a74bc26b5facce4c92265714b3a06bff55207afb0fc3dadde8b580c6f23"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "3e31e131d0d4709aebddf8ae3afe74aabd90cd8fcdda81ea84e405c551c6b1a1",
+    "dashdev_sha256": "755e5c66b52363f535ce34d6bbdcc0097bd88dab2cb80ca83dae72d5a98b0ae5",
+    "changed_fields": [],
+    "path": "nl/downloads/index.html",
+    "dashdev_url": "https://dash.dev/nl/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "ff276002dc4177847d12f7da4c117c402e541862997c74c54a52f24e69e60135"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "f0e09143ea26e602f8c921531ab32fb8b5592f82c041fd1065abbad2239c9ccf",
+    "dashdev_sha256": "b4a10aa4f6dd36808e3bbfd8b3bf4e1104046bb1da00d3721f56b74d981035a1",
+    "changed_fields": [],
+    "path": "pl/pliki-do-pobrania/index.html",
+    "dashdev_url": "https://dash.dev/pl/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "2bec5d5916994d9b03e6ab71cd990bcc1094455c52f10ff2a45a639b23c52e4a"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "dd59a419a9a91bec58e4f6a293467426dd7e27dc7cffb16a0ccc48efe43a7298",
+    "dashdev_sha256": "37d2ed76afed6acf6d1a303658bc5abcc32481178ffdef0437aabe8b5da52568",
+    "changed_fields": [],
+    "path": "pt-br/downloads/index.html",
+    "dashdev_url": "https://dash.dev/pt/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "702f3b1bcb7276740641c467a2e21450d04a3910c247e9a214bfc0e7c928c0b7"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "12ad9544f947d37c0b39ace348fb75553bd16cbadf9619f498744e5766440aed",
+    "dashdev_sha256": "145b77221cba24653fcdfcb3236707276c7ebec06901a7fb90bcce637fd1be77",
+    "changed_fields": [],
+    "path": "ru/download/index.html",
+    "dashdev_url": "https://dash.dev/ru/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "053f6a97ddbcfa9f9a33d368c219e8d21d2455583ec89a420a0fc77ee7a3c256"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "2fcb7f0dd8942de8d67e351e30fa54f3d7dfa4069169e392faf3c5d2724e2c95",
+    "dashdev_sha256": "0eb22545c83cb5ca051c54b7d14910b6951c0c4d4b2f5b6a8af120a2228f5df9",
+    "changed_fields": [],
+    "path": "th/downloads/index.html",
+    "dashdev_url": "https://dash.dev/th/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "c409debee8f202f7d89decb0ca4ecc0ac936eb532da07cdfd36a9f11095b96ba"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "57130ab655c32d219ce81431554bc4f8a8360bb2c4c836315cfd07c5325997a7",
+    "dashdev_sha256": "356f3ce1b7d21f1424543ee4ac002e4a1a1870b13663cfa4c0bafdc4d0e5f3f1",
+    "changed_fields": [],
+    "path": "tr/indirmeler/index.html",
+    "dashdev_url": "https://dash.dev/tr/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "a0a8ca4141e19b797fd0cc996cf90a6f1408599b0a4fd1b1c0f0a9c5daccd88a"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "a56f232416a9336745d014ae7fe99b8021ba7e8535434ebd70a25b32ad1833c6",
+    "dashdev_sha256": "57e2cf3f303a3ffde2694a791c73e62490b234d10454d13b6d9d9b39596b0a83",
+    "changed_fields": [],
+    "path": "uk/завантаження/index.html",
+    "dashdev_url": "https://dash.dev/uk/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "f01b99ccfe37b822cd97faffa4af33b555fee1e8cc42b3259cf31162c9a03412"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "2e57b440c9faec1e6760068b900c62a73953b6e687f1188c6b3e143485ee7237",
+    "dashdev_sha256": "a4e49cf4e71f047fe323cb7467ad65a26ef8aad3d62d287b2807eee91b215fb5",
+    "changed_fields": [],
+    "path": "vi/tai-xuong/index.html",
+    "dashdev_url": "https://dash.dev/vi/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "5ff111533042f993bb84cfb4d45819897c65f4604df2ed2f22cc8d35f00f60fb"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "1346fca276c69aaed9041e5873654523416ec6e1c5288afedecac9a255ed58cf",
+    "dashdev_sha256": "3f9617069cbecbf3c781a5aac4ed2c7e2e829f15cf3ae0f1b11821d2362e4be7",
+    "changed_fields": [],
+    "path": "zh-hans/downloads/index.html",
+    "dashdev_url": "https://dash.dev/zh-hans/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "80e71f533f5f3c5585224d31112b833540d34ccaef4280aea3165ecf874f7249"
+  },
+  {
+    "ok": true,
+    "comparison": "dash.dev-main-content-only",
+    "source_sha256": "432684ed4a257c60422e26f71a1644f073c5930f75b2336dcebdc253e0548e12",
+    "dashdev_sha256": "c7518386e0332a0733428071d75595ed458d0a502e33d96f9607f1a3ba8f3c64",
+    "changed_fields": [],
+    "path": "zh-hant/downloads/index.html",
+    "dashdev_url": "https://dash.dev/zh-hant/download.html",
+    "inventory_counts": {
+      "visible_text": 235,
+      "all_anchor_urls": 221,
+      "images": 61,
+      "inline_svg": 0
+    },
+    "main_inventory_sha256": "9955fb689c6f658974bdb01e5aa6911628764ae5d9037716bc6d43fed87f6e34"
+  }
+]

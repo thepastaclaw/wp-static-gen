@@ -1,0 +1,170 @@
+[
+  {
+    "path": "ar/downloads/index.html",
+    "html_lang": "ar",
+    "canonical": "/ar/downloads/",
+    "og_url": "https://www.dash.org/ar/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "de/downloads/index.html",
+    "html_lang": "de",
+    "canonical": "/de/downloads/",
+    "og_url": "https://www.dash.org/de/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "download/index.html",
+    "html_lang": "en-US",
+    "canonical": "/download/",
+    "og_url": "https://www.dash.org/download/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "el/downloads/index.html",
+    "html_lang": "el",
+    "canonical": "/el/downloads/",
+    "og_url": "https://www.dash.org/el/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "es/descargas/index.html",
+    "html_lang": "es",
+    "canonical": "/es/descargas/",
+    "og_url": "https://www.dash.org/es/descargas/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "fa/downloads/index.html",
+    "html_lang": "fa",
+    "canonical": "/fa/downloads/",
+    "og_url": "https://www.dash.org/fa/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "fil/mga-download/index.html",
+    "html_lang": "fil",
+    "canonical": "/fil/mga-download/",
+    "og_url": "https://www.dash.org/fil/mga-download/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "fr/telechargements/index.html",
+    "html_lang": "fr",
+    "canonical": "/fr/telechargements/",
+    "og_url": "https://www.dash.org/fr/telechargements/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "it/downloads/index.html",
+    "html_lang": "it",
+    "canonical": "/it/downloads/",
+    "og_url": "https://www.dash.org/it/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "ja/downloads/index.html",
+    "html_lang": "ja",
+    "canonical": "/ja/downloads/",
+    "og_url": "https://www.dash.org/ja/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "ko/downloads/index.html",
+    "html_lang": "ko",
+    "canonical": "/ko/downloads/",
+    "og_url": "https://www.dash.org/ko/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "nl/downloads/index.html",
+    "html_lang": "nl",
+    "canonical": "/nl/downloads/",
+    "og_url": "https://www.dash.org/nl/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "pl/pliki-do-pobrania/index.html",
+    "html_lang": "pl",
+    "canonical": "/pl/pliki-do-pobrania/",
+    "og_url": "https://www.dash.org/pl/pliki-do-pobrania/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "pt-br/downloads/index.html",
+    "html_lang": "pt",
+    "canonical": "/pt-br/downloads/",
+    "og_url": "https://www.dash.org/pt-br/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "ru/download/index.html",
+    "html_lang": "ru",
+    "canonical": "/ru/download/",
+    "og_url": "https://www.dash.org/ru/download/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "th/downloads/index.html",
+    "html_lang": "th",
+    "canonical": "/th/downloads/",
+    "og_url": "https://www.dash.org/th/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "tr/indirmeler/index.html",
+    "html_lang": "tr",
+    "canonical": "/tr/indirmeler/",
+    "og_url": "https://www.dash.org/tr/indirmeler/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "uk/завантаження/index.html",
+    "html_lang": "uk",
+    "canonical": "/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/",
+    "og_url": "https://www.dash.org/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "vi/tai-xuong/index.html",
+    "html_lang": "vi",
+    "canonical": "/vi/tai-xuong/",
+    "og_url": "https://www.dash.org/vi/tai-xuong/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "zh-hans/downloads/index.html",
+    "html_lang": "zh-Hans",
+    "canonical": "/zh-hans/downloads/",
+    "og_url": "https://www.dash.org/zh-hans/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  },
+  {
+    "path": "zh-hant/downloads/index.html",
+    "html_lang": "zh-Hant",
+    "canonical": "/zh-hant/downloads/",
+    "og_url": "https://www.dash.org/zh-hant/downloads/",
+    "all_other_locale_switcher_routes_present": true,
+    "current_locale_without_anchor": []
+  }
+]

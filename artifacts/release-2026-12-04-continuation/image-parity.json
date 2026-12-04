@@ -1,0 +1,477 @@
+[
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/download-mobile.png",
+    "dashdev_url": "https://dash.dev/assets/images/download-mobile.webp",
+    "source_sha256": "419ac5ec31605c970f3edcd23ad2cc19ef7ad9bb67b1edf3a675ffe291106766",
+    "dashdev_sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "raw_equal": false,
+    "source_dimensions": [
+      560,
+      543
+    ],
+    "dashdev_dimensions": [
+      640,
+      620
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.724194290976059,
+      1.4059129176532492,
+      1.8414364640883978,
+      0.21850828729281768
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/dash.png",
+    "dashdev_url": "https://dash.dev/assets/images/dash.webp",
+    "source_sha256": "7fe81e518eb15d1cc5db487d08da0b7585c14c30874411be3ad0f13ddf0863f1",
+    "dashdev_sha256": "22322b754f50ae65d19e258dc50841defcdffa753cb373d7a7a25df2a271b6f4",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.3795850676378771,
+      1.3780160639958376,
+      1.9626812890218521,
+      0.16257479188345472
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/edge.png",
+    "dashdev_url": "https://dash.dev/assets/images/edge.webp",
+    "source_sha256": "0d42e34e96e14b5c5c4a9312374d6c56de86ed40a599bbc2bddbea35aaf98007",
+    "dashdev_sha256": "800468d39e7e559589ecc856ed932394f1d206e6149aa6b699fd3784ca32c636",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      0.6734196149843913,
+      0.8438597489594173,
+      0.6302069784079084,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/zypto.png",
+    "dashdev_url": "https://dash.dev/assets/images/zypto.webp",
+    "source_sha256": "d5bbbae39ba33f60d1f9ebb0e0745d9870e8e1d0154f82a302edfa68cdb37ddd",
+    "dashdev_sha256": "f04c754c49923b707a85f48ddbd6c3724e06a79f931ef72d8b658245c543ae73",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      0.811150494276795,
+      0.9105139503121749,
+      1.8368520746618107,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/unstoppable-1.png",
+    "dashdev_url": "https://dash.dev/assets/images/unstoppable-1.webp",
+    "source_sha256": "c483fa2b25ca0aeffe54f1da87add5db7f4637b0698e73a00d19647f2252ea9a",
+    "dashdev_sha256": "a17e0c7ea2c5d88d8ab4af8196de6ece30b05b286d80149a39342c2e1c0487ca",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.3809914802289283,
+      1.2125634105098855,
+      1.2479066402185224,
+      0.11076515348595213
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/vultisig.png",
+    "dashdev_url": "https://dash.dev/assets/images/vultisig.webp",
+    "source_sha256": "7d2cddc9612107f6c8048aeb924bd6cafb8c200203f277ff1246b061700f2d06",
+    "dashdev_sha256": "c87141900e2f22a24e937de711a9b5a878df70fadcace8920b5277f76e34045e",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      2.2483618951612905,
+      1.8638015413631634,
+      1.979672053850156,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/stack-wallet.png",
+    "dashdev_url": "https://dash.dev/assets/images/stack-wallet.webp",
+    "source_sha256": "5578e1f16f1b21bdd0eaa47a563bb1a5c788e7b3cbb5482ef9927aa6a91f0c47",
+    "dashdev_sha256": "3144e125749129b63934e8334a2ac22b809186eff7e66a831e635fd2b22bd316",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.7582433662851196,
+      1.73948848855359,
+      1.7582433662851196,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/stack-wallet-1.png",
+    "dashdev_url": "https://dash.dev/assets/images/stack-wallet-1.webp",
+    "source_sha256": "33342f1c6a2277d27b2fa50dd884011309cb275e52111fb8a5163117561e881b",
+    "dashdev_sha256": "c6cafb8a4194fff59feb5ee82f74e9039562988db19396195ec6c121b946db52",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.9085587929240375,
+      1.7966067247658688,
+      2.000044712539022,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/guarda.png",
+    "dashdev_url": "https://dash.dev/assets/images/guarda.webp",
+    "source_sha256": "2ce48cefe7eb7945714bf8f50192923f55e5b1cfaf9cb35a1f3283dc87e63f4d",
+    "dashdev_sha256": "c32e0f1819fd05bc3c0a7ad169dbd5cb083c758c78010ecb8d0d1459b7a243dd",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.7550240634755463,
+      1.6050256893860562,
+      2.100700767429761,
+      0.16257479188345472
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/exodus.png",
+    "dashdev_url": "https://dash.dev/assets/images/exodus.webp",
+    "source_sha256": "37db9806aa5b33afe770e075904c37bb32ab12239c4a45c400ff03563d01aaed",
+    "dashdev_sha256": "f0fc297cd213bc11be7c77bee4baf40aa83790dc129822ab2bfe2029006b5d9b",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      2.011560223725286,
+      1.854204604578564,
+      2.0057719823100935,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/dash-electrum.png",
+    "dashdev_url": "https://dash.dev/assets/images/dash-electrum.webp",
+    "source_sha256": "c3a8f222c10215c1504ce32c85a185f829e15710cc5b734d2f7490ef2e6cd7f5",
+    "dashdev_sha256": "96237189df0fb9976455e2f09d22c7014afa7c3eb10ed365a2704cd226ed4f31",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      2.8026876300728407,
+      1.9834888787721123,
+      2.313963319458897,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/tangem.png",
+    "dashdev_url": "https://dash.dev/assets/images/tangem.webp",
+    "source_sha256": "46e29f49438b8d62298f6934f6fbf28d9ea843d4e56835fe823b24856ff6cc23",
+    "dashdev_sha256": "8a32e9512b2efa53b1908ebedd84b71772d3c8f0f1228fb3265af54b45135ded",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      496,
+      496
+    ],
+    "resized_for_visual_comparison": false,
+    "channel_mean_absolute_error": [
+      1.2381023998439127,
+      1.2379926508844954,
+      1.2381023998439127,
+      0.0
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/ledger.png",
+    "dashdev_url": "https://dash.dev/assets/images/ledger.webp",
+    "source_sha256": "f282eea5f963f4f32b2b628a424635eca4e4783b6080ee76924ebbfbf99886c1",
+    "dashdev_sha256": "2cfd32d901103503eaf2c3b31d4445464de86527cb0c05dd3f3761886bb52e01",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      496,
+      496
+    ],
+    "resized_for_visual_comparison": false,
+    "channel_mean_absolute_error": [
+      1.5208441727367326,
+      1.5207506828824142,
+      1.5208441727367326,
+      0.0
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/keepkey-1.png",
+    "dashdev_url": "https://dash.dev/assets/images/keepkey-1.webp",
+    "source_sha256": "bd5727b9542904abe2bd4da74905d79221e24970d204e58c4bb8c7cfe5a6d050",
+    "dashdev_sha256": "1472339c801d398691c139a6df336971e9ffad3f4e66711dc8f3afefa2f89c82",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      2.1138543834547345,
+      2.083165322580645,
+      2.1138543834547345,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/dcent.png",
+    "dashdev_url": "https://dash.dev/assets/images/dcent.webp",
+    "source_sha256": "9a9c8b87bd6e16e0b0d0e74ea27b87be1bed0c146d48a1144877658f79b173ba",
+    "dashdev_sha256": "4d63d3f8396a61635aa6c8ee38a1ee2a417019adea9991c980553621ee6b3456",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.9582872658688866,
+      1.7759170135275755,
+      1.824019575962539,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/ellipal-titan.png",
+    "dashdev_url": "https://dash.dev/assets/images/ellipal-titan.webp",
+    "source_sha256": "49104a8d1205def3e150d007a9c64f2f1eb903069ad9b68e68e9a01005e16c36",
+    "dashdev_sha256": "11121f8f551c4b3c33bd890956272a51a39f934217fbca22d3ea175ba4b37dbb",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      2.160908233610822,
+      1.7622756243496358,
+      1.8900884495317378,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/ngrave-1.png",
+    "dashdev_url": "https://dash.dev/assets/images/ngrave-1.webp",
+    "source_sha256": "c5364013be66d7413070ab3743a3b9dae44fb4e979373e9c0bfb1033a580d71d",
+    "dashdev_sha256": "abbe9bd0484347a72775179f68982d20118a5f1937769678377bde875d0fec17",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      1.865098204994797,
+      1.769571897762747,
+      1.9361748829344434,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/secux.png",
+    "dashdev_url": "https://dash.dev/assets/images/secux.webp",
+    "source_sha256": "73214f2bd382f98bd17fe6f5cdd010b37fdca75d2a77bf1ed90cd58ae485ece5",
+    "dashdev_sha256": "c97878d84e93fd43ced226e44d495a597e3c5e62c9ebf0bbcb0cfee7e9535b12",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      640,
+      640
+    ],
+    "resized_for_visual_comparison": true,
+    "channel_mean_absolute_error": [
+      0.6633308402705516,
+      0.663623504162331,
+      0.6633308402705516,
+      0.16187565036420395
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/bcvault.png",
+    "dashdev_url": "https://dash.dev/assets/images/bcvault.webp",
+    "source_sha256": "1f4731c939ad92cdc582abeb6123831d7b6ccce34c51ed32a46f6f4d5e2e3662",
+    "dashdev_sha256": "897e0e4657f326e2c992f3591409b71f68049718a5b3ba519404638211d66db1",
+    "raw_equal": false,
+    "source_dimensions": [
+      496,
+      496
+    ],
+    "dashdev_dimensions": [
+      496,
+      496
+    ],
+    "resized_for_visual_comparison": false,
+    "channel_mean_absolute_error": [
+      1.5227302289281999,
+      1.5239008844953175,
+      1.5227302289281999,
+      0.0
+    ]
+  },
+  {
+    "source_url": "https://media.dash.org/wp-content/uploads/safepal.svg",
+    "dashdev_url": "https://dash.dev/assets/images/safepal.svg",
+    "source_sha256": "48768202918d456e6b3107b0dc569dd8f1077ed9ee50626a25f17d92ef7e790b",
+    "dashdev_sha256": "f49d8b4c0a519d608f673925e0f388dae89fffa8acf399d4537f7d980af9aa29",
+    "raw_equal": false,
+    "rasterized_channel_mean_absolute_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "source_url": "/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "dashdev_url": "https://dash.dev/assets/images/cwallet.webp",
+    "source_sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "dashdev_sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "raw_equal": true,
+    "source_dimensions": [
+      400,
+      400
+    ],
+    "dashdev_dimensions": [
+      400,
+      400
+    ],
+    "resized_for_visual_comparison": false,
+    "channel_mean_absolute_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "source_url": "/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "dashdev_url": "https://dash.dev/assets/images/download-mobile.webp",
+    "source_sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "dashdev_sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "raw_equal": true,
+    "source_dimensions": [
+      640,
+      620
+    ],
+    "dashdev_dimensions": [
+      640,
+      620
+    ],
+    "resized_for_visual_comparison": false,
+    "channel_mean_absolute_error": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]
