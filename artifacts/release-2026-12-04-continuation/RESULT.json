@@ -1,0 +1,53 @@
+{
+  "status": "published_and_verified",
+  "version": "v24.0.5",
+  "release_date": "2026-12-04",
+  "predecessor": {
+    "job": "cj-20261204-174431-417f",
+    "observed_status": "pr_open",
+    "pid": null,
+    "child_pid": null,
+    "published_paths": []
+  },
+  "archive_sha256": "c77dffee5dfd44d09a213ea2852fb6074928b02b8bc7587c3cd12e9cffe7f03c",
+  "verified_allowlist": 23,
+  "replaced_html_per_environment": 21,
+  "unchanged_supplied_assets_per_environment": 2,
+  "staging_verified_before_live": true,
+  "source_bytes_modified": false,
+  "hostname_rewrite_required": false,
+  "exact_source_canonical_staging_live_repo_checks": 92,
+  "staging_raw_response_matches": 23,
+  "live_html_approved_response_matches": 21,
+  "live_raw_image_matches": 2,
+  "live_nginx_substitutions_per_html": 9,
+  "live_exact_known_cloudflare_scripts_per_html": 1,
+  "dashdev_main_content_locales_matched": 21,
+  "published_main_content_checks_matched": 42,
+  "main_image_pairs": 22,
+  "fresh_preflight_http_checks": 342,
+  "github_artifact_and_signature_digests_matched": 10,
+  "cryptographic_signature_validation": false,
+  "displayed_hex_checksums": 0,
+  "backup_root": "/root/backups/download-v24.0.5-cj-20261204-175757-e061",
+  "backup_hashes_verified_and_rechecked": 69,
+  "out_of_scope": {
+    "canonical": {
+      "unchanged_files": 2,
+      "inventory_sha256": "336e6ff0577928325d3bab4e124da5da4b8137ec16ab935e3962cee0e04635aa"
+    },
+    "staging": {
+      "unchanged_files": 6162,
+      "inventory_sha256": "9f2f1fd914e595b9d1acebe9ccf26e433de454104713afb34551ef01b0393117"
+    },
+    "live": {
+      "unchanged_files": 6197,
+      "inventory_sha256": "a98d6f4f80187bc9da0c9471f35e8fb9b09566e72897b3ff28dcc09e57f5acf2"
+    }
+  },
+  "browser": "Not rendered: both Air nodes disconnected, checked again during continuation.",
+  "repo_mirror_commit": "240e9b122d7d9a752aa1d03802c2b70e262b3612",
+  "policy_pr": "https://github.com/thepastaclaw/wp-static-gen/pull/1",
+  "workspace_policy": "Pending parent skill_workshop application; exact unified diff in docs/wp-static-site-deploy-workshop.patch.",
+  "raw_local_evidence": "/tmp/dash-publish-cj-20261204-175757-e061"
+}

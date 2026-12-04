@@ -1,0 +1,812 @@
+[
+  {
+    "name": "dashdev/ar",
+    "url": "https://dash.dev/ar/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/ar/download.html\ttext/html",
+    "error": "",
+    "sha256": "3245be31c9db8becb3997c96d3bfbbd592c3de80156b04e25f6f17aae49ba840",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/de",
+    "url": "https://dash.dev/de/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/de/download.html\ttext/html",
+    "error": "",
+    "sha256": "c9e68df6f55b5b4252741898828b0c7ae9fe2b0a042ba4040dfbc4a46783b3b2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/en",
+    "url": "https://dash.dev/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/download.html\ttext/html",
+    "error": "",
+    "sha256": "2349c4a37fe2f0fb5c6f8198aecbe2b8372b8fade0f86f0b18779b676b8fd884",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/el",
+    "url": "https://dash.dev/el/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/el/download.html\ttext/html",
+    "error": "",
+    "sha256": "cbf4a0000fdba7c25ac79c67c85e64547a5f816d298fb5e626560e05f6ba1cf8",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/es",
+    "url": "https://dash.dev/es/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/es/download.html\ttext/html",
+    "error": "",
+    "sha256": "3947001f266fac76cf28f031fa4ef3cc9f8b8b0858feffc416149138249affac",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/fa",
+    "url": "https://dash.dev/fa/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/fa/download.html\ttext/html",
+    "error": "",
+    "sha256": "2b7ee5d3c7c05bde0547b564d779fd7a8d1e51643d19867a8770e46ef82cb143",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/fil",
+    "url": "https://dash.dev/fil/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/fil/download.html\ttext/html",
+    "error": "",
+    "sha256": "f5c46b5ee07dafd363692fee92add79e3b9a0cdc5cde3cbf2578bfaf087433f2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/fr",
+    "url": "https://dash.dev/fr/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/fr/download.html\ttext/html",
+    "error": "",
+    "sha256": "305e18a00b4010a6a1d6adbad3111bb8818450b255f25e14baa1d2a86e922c82",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/it",
+    "url": "https://dash.dev/it/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/it/download.html\ttext/html",
+    "error": "",
+    "sha256": "c300b5c37cad9b9e62312b511a44fc906e5467f9ac1847736eee019fc86081d2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/ja",
+    "url": "https://dash.dev/ja/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/ja/download.html\ttext/html",
+    "error": "",
+    "sha256": "4bb19630de71a857147aeb0479bf57a0d5f1ec44a5802a60b25f4b5e01e9f104",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/ko",
+    "url": "https://dash.dev/ko/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/ko/download.html\ttext/html",
+    "error": "",
+    "sha256": "c0a2884006bda24b953d1fb5f552567a67acf2b56f05398eaa59f38cce82a60f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/nl",
+    "url": "https://dash.dev/nl/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/nl/download.html\ttext/html",
+    "error": "",
+    "sha256": "755e5c66b52363f535ce34d6bbdcc0097bd88dab2cb80ca83dae72d5a98b0ae5",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/pl",
+    "url": "https://dash.dev/pl/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/pl/download.html\ttext/html",
+    "error": "",
+    "sha256": "b4a10aa4f6dd36808e3bbfd8b3bf4e1104046bb1da00d3721f56b74d981035a1",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/pt-br",
+    "url": "https://dash.dev/pt/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/pt/download.html\ttext/html",
+    "error": "",
+    "sha256": "37d2ed76afed6acf6d1a303658bc5abcc32481178ffdef0437aabe8b5da52568",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/ru",
+    "url": "https://dash.dev/ru/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/ru/download.html\ttext/html",
+    "error": "",
+    "sha256": "145b77221cba24653fcdfcb3236707276c7ebec06901a7fb90bcce637fd1be77",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/th",
+    "url": "https://dash.dev/th/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/th/download.html\ttext/html",
+    "error": "",
+    "sha256": "0eb22545c83cb5ca051c54b7d14910b6951c0c4d4b2f5b6a8af120a2228f5df9",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/tr",
+    "url": "https://dash.dev/tr/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/tr/download.html\ttext/html",
+    "error": "",
+    "sha256": "356f3ce1b7d21f1424543ee4ac002e4a1a1870b13663cfa4c0bafdc4d0e5f3f1",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/uk",
+    "url": "https://dash.dev/uk/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/uk/download.html\ttext/html",
+    "error": "",
+    "sha256": "57e2cf3f303a3ffde2694a791c73e62490b234d10454d13b6d9d9b39596b0a83",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/vi",
+    "url": "https://dash.dev/vi/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/vi/download.html\ttext/html",
+    "error": "",
+    "sha256": "a4e49cf4e71f047fe323cb7467ad65a26ef8aad3d62d287b2807eee91b215fb5",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/zh-hans",
+    "url": "https://dash.dev/zh-hans/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/zh-hans/download.html\ttext/html",
+    "error": "",
+    "sha256": "3f9617069cbecbf3c781a5aac4ed2c7e2e829f15cf3ae0f1b11821d2362e4be7",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/zh-hant",
+    "url": "https://dash.dev/zh-hant/download.html",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/zh-hant/download.html\ttext/html",
+    "error": "",
+    "sha256": "c7518386e0332a0733428071d75595ed458d0a502e33d96f9607f1a3ba8f3c64",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/ar/downloads/index.html",
+    "url": "https://www.dash.org/ar/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/ar/downloads/\ttext/html",
+    "error": "",
+    "sha256": "a65cbea8c409fcb716955e978de973687f3f091c86931acdeceaa7a61d761e3b",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/ar/downloads/index.html",
+    "url": "https://crash.dash.org/ar/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/ar/downloads/\ttext/html",
+    "error": "",
+    "sha256": "9d1a5922acbf6f77998be83896d0da1bdd474a045853d00811021bff32917256",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/de/downloads/index.html",
+    "url": "https://www.dash.org/de/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/de/downloads/\ttext/html",
+    "error": "",
+    "sha256": "f71c9e5267033e3321a897648b5f28d2385fac3158b3d4fda7dad0e8011d3a6f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/de/downloads/index.html",
+    "url": "https://crash.dash.org/de/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/de/downloads/\ttext/html",
+    "error": "",
+    "sha256": "6798b92a42437d00cb5ad98e0d0073b29a5c49af4fdc0fc6663bae9a8045faff",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/download/index.html",
+    "url": "https://www.dash.org/download/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/download/\ttext/html",
+    "error": "",
+    "sha256": "431f26c55d479f475fc685d5c6d95c9c3c01beda9c2527420fe59cc7273bed8a",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/download/index.html",
+    "url": "https://crash.dash.org/download/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/download/\ttext/html",
+    "error": "",
+    "sha256": "649c69fed557a214bd78189712bb635ffd82a3c4233fd26a3f22112a228921ad",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/el/downloads/index.html",
+    "url": "https://www.dash.org/el/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/el/downloads/\ttext/html",
+    "error": "",
+    "sha256": "0e44d83b97ec1dc8f759923c30ab78385569375a010b56dfac90958fce6564de",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/el/downloads/index.html",
+    "url": "https://crash.dash.org/el/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/el/downloads/\ttext/html",
+    "error": "",
+    "sha256": "6ed0d4a6b1be1f3afcb670186ba93c181cbe63307787903ea5bd4a351d186044",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/es/descargas/index.html",
+    "url": "https://www.dash.org/es/descargas/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/es/descargas/\ttext/html",
+    "error": "",
+    "sha256": "8ebcdd139160096196e166776fa8b6fbf5e022ff79f9b6a49f99e7f246ee1dc0",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/es/descargas/index.html",
+    "url": "https://crash.dash.org/es/descargas/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/es/descargas/\ttext/html",
+    "error": "",
+    "sha256": "953e3eb3b29ec6744e7e490a41c19b022311e07e94bb75fbad1677c36e463cdc",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/fa/downloads/index.html",
+    "url": "https://www.dash.org/fa/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/fa/downloads/\ttext/html",
+    "error": "",
+    "sha256": "20754356c1ced1ae879ab197c47ed13e82616cdf5ae938973fc48142f68801ef",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/fa/downloads/index.html",
+    "url": "https://crash.dash.org/fa/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/fa/downloads/\ttext/html",
+    "error": "",
+    "sha256": "25c8c0f12fd558b36f7b2ebb19bc6e588cb19f03279d4a240e2680a4edb53290",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/fil/mga-download/index.html",
+    "url": "https://www.dash.org/fil/mga-download/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/fil/mga-download/\ttext/html",
+    "error": "",
+    "sha256": "b702a448423d671283bdbff89693e8a75d8cf0f7427a4d094a8c5f78b5e86d61",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/fil/mga-download/index.html",
+    "url": "https://crash.dash.org/fil/mga-download/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/fil/mga-download/\ttext/html",
+    "error": "",
+    "sha256": "6efcfafaafa4816a206f68a52b226541828e988f5b687628ec1a929931ce0f14",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/fr/telechargements/index.html",
+    "url": "https://www.dash.org/fr/telechargements/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/fr/telechargements/\ttext/html",
+    "error": "",
+    "sha256": "8017cc7ffe1e9253d13ee4a6c07a5f3e70bfaa9c0f81c13c9dfc5d5e5bce3836",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/fr/telechargements/index.html",
+    "url": "https://crash.dash.org/fr/telechargements/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/fr/telechargements/\ttext/html",
+    "error": "",
+    "sha256": "cdccc9c9790243ac695068603aa0af9ff70a0890b7acfc54808aaff27e5c8411",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/it/downloads/index.html",
+    "url": "https://www.dash.org/it/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/it/downloads/\ttext/html",
+    "error": "",
+    "sha256": "6431cbc922329287c8a313f64208f24b20672d76e694d90d120374c78b0550cb",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/it/downloads/index.html",
+    "url": "https://crash.dash.org/it/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/it/downloads/\ttext/html",
+    "error": "",
+    "sha256": "ed86ae38e92522016a898738e1aee6365a52f32b4fa25eaca104108bd087f832",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/ja/downloads/index.html",
+    "url": "https://www.dash.org/ja/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/ja/downloads/\ttext/html",
+    "error": "",
+    "sha256": "383fe20bdfdf2791873da2c22e7c86a22a6c3cb61ec742052cf6eeaffaa93055",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/ja/downloads/index.html",
+    "url": "https://crash.dash.org/ja/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/ja/downloads/\ttext/html",
+    "error": "",
+    "sha256": "558c7d6c207d819af346ce285e2193bbfd8ebdda46308b73eeb5dcae5ee5f61e",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/ko/downloads/index.html",
+    "url": "https://www.dash.org/ko/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/ko/downloads/\ttext/html",
+    "error": "",
+    "sha256": "e799b5f4d59b4e1b83ec3d1e8238a3303176e1bead54f924d245a1d44f28b3c5",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/ko/downloads/index.html",
+    "url": "https://crash.dash.org/ko/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/ko/downloads/\ttext/html",
+    "error": "",
+    "sha256": "d64f91eae0f0dc6402300fcb01f86e5515553a4b8638a5a1a8f8493ecda7e6b2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/nl/downloads/index.html",
+    "url": "https://www.dash.org/nl/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/nl/downloads/\ttext/html",
+    "error": "",
+    "sha256": "6a2d07c9c99149833e443543ec6ee3e49f03d5b73bec849be651c0ad1c115fab",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/nl/downloads/index.html",
+    "url": "https://crash.dash.org/nl/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/nl/downloads/\ttext/html",
+    "error": "",
+    "sha256": "6430cb84ff3c6cc49a6e43910333d719fff34b0525a530894c28fdc800b06828",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/pl/pliki-do-pobrania/index.html",
+    "url": "https://www.dash.org/pl/pliki-do-pobrania/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/pl/pliki-do-pobrania/\ttext/html",
+    "error": "",
+    "sha256": "9df24018f9883cddee2431de711c31b75535e5d53eb0d27426ea2ac597312599",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/pl/pliki-do-pobrania/index.html",
+    "url": "https://crash.dash.org/pl/pliki-do-pobrania/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/pl/pliki-do-pobrania/\ttext/html",
+    "error": "",
+    "sha256": "0702e98a69a92de4790091b268c5ecb08b9713a477cc1a3a73078d50fd5d91af",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/pt-br/downloads/index.html",
+    "url": "https://www.dash.org/pt-br/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/pt-br/downloads/\ttext/html",
+    "error": "",
+    "sha256": "3ccf3496e461ef1c5de72a6ff6588b983d0a397ae65522de41a9bd72ae47256d",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/pt-br/downloads/index.html",
+    "url": "https://crash.dash.org/pt-br/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/pt-br/downloads/\ttext/html",
+    "error": "",
+    "sha256": "1a37a96f69ad9aa7e9c2768a7d31b4857b74cfc3358fe0e666e08f9f3949c0f2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/ru/download/index.html",
+    "url": "https://www.dash.org/ru/download/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/ru/download/\ttext/html",
+    "error": "",
+    "sha256": "483a39adf46550195ab67c18df9ea9958c3f9f6f6d196c1102388684d09ce251",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/ru/download/index.html",
+    "url": "https://crash.dash.org/ru/download/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/ru/download/\ttext/html",
+    "error": "",
+    "sha256": "cc41dc5d6de03f52bdb26cddffa87a052c65bb928428383a010343758be29f56",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/th/downloads/index.html",
+    "url": "https://www.dash.org/th/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/th/downloads/\ttext/html",
+    "error": "",
+    "sha256": "bf9d86acbb6f8fbb0228b9de900df2dbb0236c00b9a3ba5d4764195d6721d7ea",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/th/downloads/index.html",
+    "url": "https://crash.dash.org/th/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/th/downloads/\ttext/html",
+    "error": "",
+    "sha256": "dae4ebecf8bc048c28ecdb558b784b10a4e4586d969e202d66f3739d635a6ab2",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/tr/indirmeler/index.html",
+    "url": "https://www.dash.org/tr/indirmeler/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/tr/indirmeler/\ttext/html",
+    "error": "",
+    "sha256": "723363832d515bb040cc7783fdade06c9e3e94e0e81f2aee1de524127edebbc6",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/tr/indirmeler/index.html",
+    "url": "https://crash.dash.org/tr/indirmeler/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/tr/indirmeler/\ttext/html",
+    "error": "",
+    "sha256": "5b16ccfdf61ee85e24268a0077d2e1a67b8b55cb9b6fd67755804dfd65ae4f2d",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/uk/завантаження/index.html",
+    "url": "https://www.dash.org/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/\ttext/html",
+    "error": "",
+    "sha256": "e339fb292081924e27a87e56f25733d16d53cb2228549940fd644f82010bb677",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/uk/завантаження/index.html",
+    "url": "https://crash.dash.org/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/uk/%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D1%8F/\ttext/html",
+    "error": "",
+    "sha256": "b82a6851d6bd58682674fd992b86118ae234ac3760d8645f447ec9a7bd0a04dd",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/vi/tai-xuong/index.html",
+    "url": "https://www.dash.org/vi/tai-xuong/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/vi/tai-xuong/\ttext/html",
+    "error": "",
+    "sha256": "79d9df72864adc2456d4852b26c99617353bfbc682b531721093529ceeb1c541",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/vi/tai-xuong/index.html",
+    "url": "https://crash.dash.org/vi/tai-xuong/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/vi/tai-xuong/\ttext/html",
+    "error": "",
+    "sha256": "d434ee3ea003c721bb728fc1390bac42976cfc31fa130a2628c4dc5b7a45f08c",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "url": "https://www.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp\timage/webp",
+    "error": "",
+    "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "url": "https://crash.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp\timage/webp",
+    "error": "",
+    "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "url": "https://www.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp\timage/webp",
+    "error": "",
+    "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "url": "https://crash.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp\timage/webp",
+    "error": "",
+    "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/zh-hans/downloads/index.html",
+    "url": "https://www.dash.org/zh-hans/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/zh-hans/downloads/\ttext/html",
+    "error": "",
+    "sha256": "10c19212b6a02424b6d221b1d0469971d3bb0976ad9ca0c82efbad19ac0cf101",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/zh-hans/downloads/index.html",
+    "url": "https://crash.dash.org/zh-hans/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/zh-hans/downloads/\ttext/html",
+    "error": "",
+    "sha256": "288c2f9be11cb1bfdc362bd895c48b3757a09a92d606bf2034004b6d2acb4b53",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "live/zh-hant/downloads/index.html",
+    "url": "https://www.dash.org/zh-hant/downloads/",
+    "rc": 0,
+    "result": "200\thttps://www.dash.org/zh-hant/downloads/\ttext/html",
+    "error": "",
+    "sha256": "4da11876be43a9c5f0939d90312a41654df64e4ee12ba0accdd57ac08014f79f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "staging/zh-hant/downloads/index.html",
+    "url": "https://crash.dash.org/zh-hant/downloads/",
+    "rc": 0,
+    "result": "200\thttps://crash.dash.org/zh-hant/downloads/\ttext/html",
+    "error": "",
+    "sha256": "0fb40e3e228722190cfa66ad4bafc4d171dd44465c2877415da49bb37f98ea8f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/assets/cwallet.webp",
+    "url": "https://dash.dev/assets/images/cwallet.webp",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/assets/images/cwallet.webp\timage/webp",
+    "error": "",
+    "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "dashdev/assets/download-mobile.webp",
+    "url": "https://dash.dev/assets/images/download-mobile.webp",
+    "rc": 0,
+    "result": "200\thttps://dash.dev/assets/images/download-mobile.webp\timage/webp",
+    "error": "",
+    "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  },
+  {
+    "name": "release/0",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-aarch64-linux-gnu.tar.gz",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/04f4f9d6-5def-4f1c-9528-b97a1a3e85d6\tapplication/octet-stream",
+    "error": "",
+    "sha256": "581af2618864eeab20faa18d49a9fe17e48b77d11cce9cf9b383389c204c4476",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/1",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-aarch64-linux-gnu.tar.gz.asc",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/dae57aa4-5685-4807-b8ce-5cb0aa6748a3\tapplication/octet-stream",
+    "error": "",
+    "sha256": "ad2f27deed308fb3df22c2d6f7b76e4007ee87e2eed3b3e2d6394fb3e0eb1b32",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/2",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-arm64-apple-darwin.zip",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/77fd41d0-01f8-4162-b514-f00dc677e125\tapplication/octet-stream",
+    "error": "",
+    "sha256": "3e67b2dc522ed25a80570fa6b977d6be2a5d6457b3adcb8fcb8df8b8ec8eeadd",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/3",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-arm64-apple-darwin.zip.asc",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/5af14e9e-4a72-4282-b4ce-57b700236447\tapplication/octet-stream",
+    "error": "",
+    "sha256": "ac1f9635a80caf10feb2bfd2171b94d25920c0f6e535d0125657723945a8b418",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/4",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-win64-setup.exe",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/78169ce7-993e-40ec-a67c-871643a066a2\tapplication/octet-stream",
+    "error": "",
+    "sha256": "0f88d1eb6eb33e44506e2c12488fea81702e33afe1de044026e00d09ba3821b9",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/5",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-win64-setup.exe.asc",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/ae9e0aa9-46e8-435c-b4eb-599c7fa0570a\tapplication/octet-stream",
+    "error": "",
+    "sha256": "cdd5d2c1b8532cc8a92a9770e0dafb1b9b301db59b8650edd3ddc32dfb2686e4",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/6",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-apple-darwin.zip",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/142e41af-40d4-46da-aae5-8a8c09183f3a\tapplication/octet-stream",
+    "error": "",
+    "sha256": "ba0f19de95109804ec074a31a8f1db4c1aab4727f35a9a40dcb7202e84cc9706",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/7",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-apple-darwin.zip.asc",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/e0146d82-77b2-45a8-9af0-d918a9094ed9\tapplication/octet-stream",
+    "error": "",
+    "sha256": "da7c04fa92696d25918ee08f1270e553beb2dad48fc9e8c8e0c2bb3d93611520",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/8",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-linux-gnu.tar.gz",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/aad89646-c9f8-41a1-8589-f670c97bfe21\tapplication/octet-stream",
+    "error": "",
+    "sha256": "5f2f90263d843076b1386c83eca368137c6b1772e628829845084a854b5f0851",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "release/9",
+    "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-linux-gnu.tar.gz.asc",
+    "rc": 0,
+    "result": "200\thttps://release-assets.githubusercontent.com/github-production-release-asset/19352450/3704f05b-7bc0-4ce7-91bb-e06dad9bb49b\tapplication/octet-stream",
+    "error": "",
+    "sha256": "564099718056b1818833ed7138b1a835b11c3ce3f1a4fadf510aa39f2f972d7e",
+    "method": "HEAD",
+    "response_hash_kind": "saved HEAD response headers, not artifact bytes",
+    "effective_url_signed_query_omitted": true
+  },
+  {
+    "name": "github/release",
+    "url": "https://api.github.com/repos/dashpay/dash/releases/tags/v24.0.5",
+    "rc": 0,
+    "result": "200\thttps://api.github.com/repos/dashpay/dash/releases/tags/v24.0.5\tapplication/json; charset=utf-8",
+    "error": "",
+    "sha256": "ff77a7d7149c0f12705af1ee8a663aa43b4c1aaeb4d84779f76a493ba7e6c94a",
+    "method": "GET",
+    "response_hash_kind": "response body"
+  }
+]

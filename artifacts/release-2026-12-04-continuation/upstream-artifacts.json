@@ -1,0 +1,76 @@
+{
+  "tag": "v24.0.5",
+  "files": [
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-aarch64-linux-gnu.tar.gz",
+      "size": 64560999,
+      "sha256": "810ce37cf19163d291c7e195bb5764c41a086e9d85d5fa299a70cfc4bb8999bf",
+      "github_digest": "sha256:810ce37cf19163d291c7e195bb5764c41a086e9d85d5fa299a70cfc4bb8999bf",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-aarch64-linux-gnu.tar.gz.asc",
+      "size": 265,
+      "sha256": "8b024c0e07f7ded6a05254409362a75f4efd3da97aa8b99e7c925c251cbbc665",
+      "github_digest": "sha256:8b024c0e07f7ded6a05254409362a75f4efd3da97aa8b99e7c925c251cbbc665",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-arm64-apple-darwin.zip",
+      "size": 20554042,
+      "sha256": "884d1af6f7bc32344cc9c13b0ab294da8042133c29e08adb077faa31df0677d2",
+      "github_digest": "sha256:884d1af6f7bc32344cc9c13b0ab294da8042133c29e08adb077faa31df0677d2",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-arm64-apple-darwin.zip.asc",
+      "size": 265,
+      "sha256": "692dcb4864365c76171413a4696b726dd8c51ec5c705a50537cad9b05e8bd09e",
+      "github_digest": "sha256:692dcb4864365c76171413a4696b726dd8c51ec5c705a50537cad9b05e8bd09e",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-win64-setup.exe",
+      "size": 46315112,
+      "sha256": "d0fe47146f5be21c355c95c34ade3212d31dce6dca42783aa43726a2e454d99a",
+      "github_digest": "sha256:d0fe47146f5be21c355c95c34ade3212d31dce6dca42783aa43726a2e454d99a",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-win64-setup.exe.asc",
+      "size": 265,
+      "sha256": "99d1adc3e973d549a0358d9ce326bef69706ae645b23fa81a6b27e0faefe0b77",
+      "github_digest": "sha256:99d1adc3e973d549a0358d9ce326bef69706ae645b23fa81a6b27e0faefe0b77",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-apple-darwin.zip",
+      "size": 22030734,
+      "sha256": "f1ed726071ebc6c7703886d9e7e3f9ae6e586dfa758b3f5d18ae3626afcdb222",
+      "github_digest": "sha256:f1ed726071ebc6c7703886d9e7e3f9ae6e586dfa758b3f5d18ae3626afcdb222",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-apple-darwin.zip.asc",
+      "size": 265,
+      "sha256": "9111e2ececc02a7577e898a97d22f7d0b74eb5b786532b65922d35409ff9bfb5",
+      "github_digest": "sha256:9111e2ececc02a7577e898a97d22f7d0b74eb5b786532b65922d35409ff9bfb5",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-linux-gnu.tar.gz",
+      "size": 67778741,
+      "sha256": "3e73cb64ff961e56e4c18416b5d6df5a99a94e4b41eab90f523cc1bfba4f2007",
+      "github_digest": "sha256:3e73cb64ff961e56e4c18416b5d6df5a99a94e4b41eab90f523cc1bfba4f2007",
+      "digest_matches": true
+    },
+    {
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.5/dashcore-24.0.5-x86_64-linux-gnu.tar.gz.asc",
+      "size": 265,
+      "sha256": "10049fa69503df8ca395fd65b616faf2443bc813b6477b828a0688e001d243a5",
+      "github_digest": "sha256:10049fa69503df8ca395fd65b616faf2443bc813b6477b828a0688e001d243a5",
+      "digest_matches": true
+    }
+  ],
+  "cryptographic_signature_validation": false
+}

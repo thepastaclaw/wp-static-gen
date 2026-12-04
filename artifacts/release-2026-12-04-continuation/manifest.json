@@ -1,0 +1,140 @@
+[
+  {
+    "path": "ar/downloads/index.html",
+    "size": 199817,
+    "sha256": "09c85dd3d9623ce8bd22a6c3c2baa5c67d084748d5d3123839fc536392fd8226",
+    "md5": "513074dddb6acdf88693c13b591f1c72"
+  },
+  {
+    "path": "de/downloads/index.html",
+    "size": 194907,
+    "sha256": "57ee533f122eaae9b389b940bd540304d6907ecb1d588fae0622f79abbe2e9cb",
+    "md5": "a2bf39a35b14d44cee0c462a3a29d26b"
+  },
+  {
+    "path": "download/index.html",
+    "size": 193752,
+    "sha256": "2a5a0e56909dffe53b6f72ecdcba1555f3b1e08bd2dc7d3668b1b72592b12c16",
+    "md5": "be5aeb8ba1ecf3c6fc170082eb2d321e"
+  },
+  {
+    "path": "el/downloads/index.html",
+    "size": 207055,
+    "sha256": "92aff34f3720257135d4f55a62912219f9f9bbdf98750073f159eda345289a52",
+    "md5": "fd10f868e928dab5fe16c94fae3b197a"
+  },
+  {
+    "path": "es/descargas/index.html",
+    "size": 195268,
+    "sha256": "c0d6cf7e08a45c0150970438618454914bb97c326aca8baedf591df21f035942",
+    "md5": "d58b4a5bca5063a69f06c947e5fcaf67"
+  },
+  {
+    "path": "fa/downloads/index.html",
+    "size": 204797,
+    "sha256": "552b345ae6cc148bed36c30735211c4fd36c284fc5c49209b7d01efad6f6ad56",
+    "md5": "464964b2d08bda57b4b2b8fe3b0f7ca6"
+  },
+  {
+    "path": "fil/mga-download/index.html",
+    "size": 198004,
+    "sha256": "dcfae6bfffbc856058647bf266f3f761b5732a4bde597e541aa558a3b8fdf1e8",
+    "md5": "b27a6a20e9301f7ae32d6edc4266e568"
+  },
+  {
+    "path": "fr/telechargements/index.html",
+    "size": 196273,
+    "sha256": "1f6b153c8b308d1c485685fde139ee866b978b3aaac9edca929bb1ea9e20e522",
+    "md5": "09911d0c69ec15b37554800a23058347"
+  },
+  {
+    "path": "it/downloads/index.html",
+    "size": 193816,
+    "sha256": "a7d06798a0c6e14e3181135a81cf4d67b8ad37333718cac0132cf0a4f4eea3ac",
+    "md5": "df1d927e3cad7267a4f67c32224ca3b4"
+  },
+  {
+    "path": "ja/downloads/index.html",
+    "size": 199610,
+    "sha256": "e5ca726c0662545756f99df013b0cc7c6f0372222afbf081ba2ca1712ee7aa51",
+    "md5": "87daaa4c239d06d71594c0d838c8c1f0"
+  },
+  {
+    "path": "ko/downloads/index.html",
+    "size": 196270,
+    "sha256": "85aabfaba51711fab502a886d70f65edd0dc164677e212799bdec8d6ae02493c",
+    "md5": "ba487c3ad61090aaa5d747c19bcb2695"
+  },
+  {
+    "path": "nl/downloads/index.html",
+    "size": 193796,
+    "sha256": "3e31e131d0d4709aebddf8ae3afe74aabd90cd8fcdda81ea84e405c551c6b1a1",
+    "md5": "74387245a3a2b2d9734bc80a2ca25034"
+  },
+  {
+    "path": "pl/pliki-do-pobrania/index.html",
+    "size": 196518,
+    "sha256": "f0e09143ea26e602f8c921531ab32fb8b5592f82c041fd1065abbad2239c9ccf",
+    "md5": "f41781261406649dae762d7ccf2a55ca"
+  },
+  {
+    "path": "pt-br/downloads/index.html",
+    "size": 194795,
+    "sha256": "dd59a419a9a91bec58e4f6a293467426dd7e27dc7cffb16a0ccc48efe43a7298",
+    "md5": "60b14c896ac555b672d3a625be8f0533"
+  },
+  {
+    "path": "ru/download/index.html",
+    "size": 207529,
+    "sha256": "12ad9544f947d37c0b39ace348fb75553bd16cbadf9619f498744e5766440aed",
+    "md5": "9f392793c9de9dccd77fcbb8fa13195b"
+  },
+  {
+    "path": "th/downloads/index.html",
+    "size": 210507,
+    "sha256": "2fcb7f0dd8942de8d67e351e30fa54f3d7dfa4069169e392faf3c5d2724e2c95",
+    "md5": "43cc67289271571d6284b1b5e01445ea"
+  },
+  {
+    "path": "tr/indirmeler/index.html",
+    "size": 196696,
+    "sha256": "57130ab655c32d219ce81431554bc4f8a8360bb2c4c836315cfd07c5325997a7",
+    "md5": "084bc5c510a9fa6612c96f33c4d8ab75"
+  },
+  {
+    "path": "uk/завантаження/index.html",
+    "size": 206040,
+    "sha256": "a56f232416a9336745d014ae7fe99b8021ba7e8535434ebd70a25b32ad1833c6",
+    "md5": "e8b731ae76695a68443789ac75bddcfd"
+  },
+  {
+    "path": "vi/tai-xuong/index.html",
+    "size": 198911,
+    "sha256": "2e57b440c9faec1e6760068b900c62a73953b6e687f1188c6b3e143485ee7237",
+    "md5": "a45763338726947534147f34b0811d03"
+  },
+  {
+    "path": "wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "size": 16248,
+    "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f",
+    "md5": "f64f662cc213e41f49196ac0c50d0b6a"
+  },
+  {
+    "path": "wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "size": 39468,
+    "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8",
+    "md5": "ea4dd52a26ed55ec9d0871c5084bd622"
+  },
+  {
+    "path": "zh-hans/downloads/index.html",
+    "size": 193691,
+    "sha256": "1346fca276c69aaed9041e5873654523416ec6e1c5288afedecac9a255ed58cf",
+    "md5": "12c6a96781a62aac49a82989fbfd77de"
+  },
+  {
+    "path": "zh-hant/downloads/index.html",
+    "size": 192366,
+    "sha256": "432684ed4a257c60422e26f71a1644f073c5930f75b2336dcebdc253e0548e12",
+    "md5": "34a4989c239ccce95491098010892fd9"
+  }
+]

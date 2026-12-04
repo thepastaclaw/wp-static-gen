@@ -1,0 +1,201 @@
+[
+  {
+    "path": "ar/downloads/index.html",
+    "locale": "ar",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "0341b80fe7e19de94fc52035feb385580085daff0230c0919b6eafa1f86338e0",
+    "dashdev_text_sha256": "767f49898956fae347df886527fbc7f313a03f41d11f88434cfeb2ba9d7ef021",
+    "diff": "--- current-dash.dev/ar/download.html\n\n+++ supplied/ar/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n تنزيل محفظة Dash للجوال | Dash\n ابدأ الآن\n الرئيسية\n-محفظة داش\n الأعمال\n التحميلات\n اشتري عبر الإنترنت\n أين تنفق\n-حقيبة التاجر\n المؤسسات\n المؤسسات\n المتداولين\n@@ -15,22 +13,15 @@\n\n FastPass\n المطورين\n المطورين\n-Evolution\n-التوثيق\n المساهمة\n الموفرون والأدوات\n خريطة الطريق\n-إرشادات العلامة التجارية\n المجتمع\n المجتمع\n-الفريق\n مصادر التعلم\n-تواصل معنا\n منتدى\n Masternodes\n التعدين\n-التقويم\n-دردشات الفعاليات\n المدونة\n Language | العربية\n English\n@@ -314,57 +305,41 @@\n\n شارك في المناقشة\n الشبكات الاجتماعية\n الرئيسية\n-محفظة داش\n الأعمال\n التحميلات\n اشتري عبر الإنترنت\n أين تنفق\n-حقيبة التاجر\n المؤسسات\n المتداولين\n الخدمات المالية\n تنظيمية\n FastPass\n المطورين\n-Evolution\n-التوثيق\n المساهمة\n الموفرون والأدوات\n خريطة الطريق\n-إرشادات العلامة التجارية\n المجتمع\n-الفريق\n مصادر التعلم\n-تواصل معنا\n منتدى\n Masternodes\n التعدين\n-التقويم\n-دردشات الفعاليات\n المدونة\n الرئيسية\n-محفظة داش\n الأعمال\n التحميلات\n اشتري عبر الإنترنت\n أين تنفق\n-حقيبة التاجر\n المؤسسات\n المتداولين\n الخدمات المالية\n تنظيمية\n FastPass\n المطورين\n-Evolution\n-التوثيق\n المساهمة\n الموفرون والأدوات\n خريطة الطريق\n-إرشادات العلامة التجارية\n المجتمع\n-الفريق\n مصادر التعلم\n-تواصل معنا\n منتدى\n Masternodes\n التعدين\n@@ -378,7 +353,6 @@\n\n /\n بيان الخصوصية\n /\n-سياسة خصوصية DashPay\n يستخدم هذا الموقع ملفات تعريف الارتباط لتحسين تجربتك.\n مفهوم\n التفاصيل"
+  },
+  {
+    "path": "de/downloads/index.html",
+    "locale": "de",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "04569beefe62d7632eca77765b3af9260bb32df66ae1699ba0da71ae68de3fbe",
+    "dashdev_text_sha256": "766368c52a5782a5cf3ea1ae99dc3aeeed7c50d435d5224e2fd97744fcc853f6",
+    "diff": "--- current-dash.dev/de/download.html\n\n+++ supplied/de/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n Mobile Dash Wallet herunterladen | Dash\n Erste Schritte\n Startseite\n-Dash Wallet\n Unternehmen\n Downloads\n Online kaufen\n Mit Dash bezahlen\n-Händler-Kit\n Institutionen\n Institutionen\n Trader\n@@ -15,22 +13,15 @@\n\n FastPass\n Entwickler\n Entwickler\n-Evolution\n-Dokumentation\n Beitragen\n Anbieter und Werkzeuge\n Roadmap\n-Markenrichtlinien\n Community\n Community\n-Team\n Weiterführende Materialien\n-Kontakt\n Forum\n Masternodes\n Mining\n-Kalender\n-Event-Chats\n Blog\n Language | Deutsch\n English\n@@ -314,57 +305,41 @@\n\n Beteilige dich an der Diskussion\n Dash in den sozialen Netzwerken\n Startseite\n-Dash Wallet\n Unternehmen\n Downloads\n Online kaufen\n Mit Dash bezahlen\n-Händler-Kit\n Institutionen\n Trader\n Finanzdienstleistungen\n Regulatorisch\n FastPass\n Entwickler\n-Evolution\n-Dokumentation\n Beitragen\n Anbieter und Werkzeuge\n Roadmap\n-Markenrichtlinien\n Community\n-Team\n Weiterführende Materialien\n-Kontakt\n Forum\n Masternodes\n Mining\n-Kalender\n-Event-Chats\n Blog\n Startseite\n-Dash Wallet\n Unternehmen\n Downloads\n Online kaufen\n Mit Dash bezahlen\n-Händler-Kit\n Institutionen\n Trader\n Finanzdienstleistungen\n Regulatorisch\n FastPass\n Entwickler\n-Evolution\n-Dokumentation\n Beitragen\n Anbieter und Werkzeuge\n Roadmap\n-Markenrichtlinien\n Community\n-Team\n Weiterführende Materialien\n-Kontakt\n Forum\n Masternodes\n Mining\n@@ -378,7 +353,6 @@\n\n /\n Datenschutzerklärung\n /\n-DashPay Datenschutzrichtlinie\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "download/index.html",
+    "locale": "en",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "ae48169a60e7976b7f0606a840a424d23b9c1d76ef72aa852ac9d62a01c50781",
+    "dashdev_text_sha256": "dd9c27e3be5f626d7cd762241030f13645a6d35360708693a76ba8771d7282a9",
+    "diff": "--- current-dash.dev/en/download.html\n\n+++ supplied/download/index.html\n\n@@ -29,8 +29,6 @@\n\n Forum\n Masternodes\n Mining\n-Calendar\n-Event Chats\n Blog\n Language | English\n English\n@@ -339,8 +337,6 @@\n\n Forum\n Masternodes\n Mining\n-Calendar\n-Event Chats\n Blog\n Home\n DashPay"
+  },
+  {
+    "path": "el/downloads/index.html",
+    "locale": "el",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "ae8420e4b2bc4ce46d5d272473dbd7172af5c81c1e521540b182ecfbffdfaf93",
+    "dashdev_text_sha256": "29cc2484625537cdff0bd3946265e4d5af12ad8e1fc3a08c26415b5a4d724472",
+    "diff": "--- current-dash.dev/el/download.html\n\n+++ supplied/el/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n Λήψη Dash Mobile Wallet | Dash\n Ξεκινήστε\n Αρχική\n-Dash Πορτοφόλι\n Επιχειρήσεις\n Λήψεις\n Αγοράστε Online\n Πού να ξοδέψετε\n-Κιτ Εμπόρων\n Ιδρύματα\n Ιδρύματα\n Έμποροι\n@@ -15,22 +13,15 @@\n\n FastPass\n Προγραμματιστές\n Προγραμματιστές\n-Evolution\n-Τεκμηρίωση\n Συνεισφορά\n Παροχείς και Εργαλεία\n Οδικός Χάρτης\n-Οδηγός Επωνυμίας\n Κοινότητα\n Κοινότητα\n-Ομάδα\n Πηγές Μάθησης\n-Επικοινωνήστε\n Φόρουμ\n Masternodes\n Εξόρυξη\n-Ημερολόγιο\n-Συνομιλίες Εκδηλώσεων\n Blog\n Language | Ελληνικά\n English\n@@ -314,57 +305,41 @@\n\n ΣΥΜΜΕΤΕΧΕΤΕ ΣΤΗ ΣΥΖΗΤΗΣΗ\n ΚΟΙΝΩΝΙΚΟΠΟΙΗΘΕΙΤΕ\n Αρχική\n-Dash Πορτοφόλι\n Επιχειρήσεις\n Λήψεις\n Αγοράστε Online\n Πού να ξοδέψετε\n-Κιτ Εμπόρων\n Ιδρύματα\n Έμποροι\n Χρηματοπιστωτικές υπηρεσίες\n Κανονισμοί\n FastPass\n Προγραμματιστές\n-Evolution\n-Τεκμηρίωση\n Συνεισφορά\n Παροχείς και Εργαλεία\n Οδικός Χάρτης\n-Οδηγός Επωνυμίας\n Κοινότητα\n-Ομάδα\n Πηγές Μάθησης\n-Επικοινωνήστε\n Φόρουμ\n Masternodes\n Εξόρυξη\n-Ημερολόγιο\n-Συνομιλίες Εκδηλώσεων\n Blog\n Αρχική\n-Dash Πορτοφόλι\n Επιχειρήσεις\n Λήψεις\n Αγοράστε Online\n Πού να ξοδέψετε\n-Κιτ Εμπόρων\n Ιδρύματα\n Έμποροι\n Χρηματοπιστωτικές υπηρεσίες\n Κανονισμοί\n FastPass\n Προγραμματιστές\n-Evolution\n-Τεκμηρίωση\n Συνεισφορά\n Παροχείς και Εργαλεία\n Οδικός Χάρτης\n-Οδηγός Επωνυμίας\n Κοινότητα\n-Ομάδα\n Πηγές Μάθησης\n-Επικοινωνήστε\n Φόρουμ\n Masternodes\n Εξόρυξη\n@@ -378,7 +353,6 @@\n\n /\n Δήλωση Απορρήτου\n /\n-Πολιτική Απορρήτου DashPay\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "es/descargas/index.html",
+    "locale": "es",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "2a75c759499bae83b1cebaba2167510b017fae2e8acb193ac499c45d457754b3",
+    "dashdev_text_sha256": "d6e69d7ac90a8a6d8be1f9ec42963520d877169b8caa4e06388bd0a9f3be404a",
+    "diff": "--- current-dash.dev/es/download.html\n\n+++ supplied/es/descargas/index.html\n\n@@ -1,12 +1,10 @@\n\n Descarga la billetera móvil de Dash | Dash\n Comenzar\n Inicio\n-DashPay\n Negocios\n Descargas\n Compré en línea.\n Donde gastar\n-Kit para Comerciantes\n Instituciones\n Instituciones\n Comerciantes\n@@ -15,22 +13,15 @@\n\n FastPass\n Desarrolladores\n Desarrolladores\n-Evolución\n-Documentación\n Contribuyendo\n Proveedores y herramientas\n Hoja de ruta\n-Guía de Marca\n Comunidad\n Comunidad\n-Equipo\n Recursos de aprendizaje\n-Conéctate\n Foro\n Masternodes\n Minería\n-Calendario\n-Chats de Eventos\n Blog\n Language | Español\n English\n@@ -314,57 +305,41 @@\n\n ÚNETE A LA DISCUSIÓN\n SÉ SOCIAL\n Inicio\n-DashPay\n Negocios\n Descargas\n Compré en línea.\n Donde gastar\n-Kit para Comerciantes\n Instituciones\n Comerciantes\n Servicios financieros\n Regulador\n FastPass\n Desarrolladores\n-Evolución\n-Documentación\n Contribuyendo\n Proveedores y herramientas\n Hoja de ruta\n-Guía de Marca\n Comunidad\n-Equipo\n Recursos de aprendizaje\n-Conéctate\n Foro\n Masternodes\n Minería\n-Calendario\n-Chats de Eventos\n Blog\n Inicio\n-DashPay\n Negocios\n Descargas\n Compré en línea.\n Donde gastar\n-Kit para Comerciantes\n Instituciones\n Comerciantes\n Servicios financieros\n Regulador\n FastPass\n Desarrolladores\n-Evolución\n-Documentación\n Contribuyendo\n Proveedores y herramientas\n Hoja de ruta\n-Guía de Marca\n Comunidad\n-Equipo\n Recursos de aprendizaje\n-Conéctate\n Foro\n Masternodes\n Minería\n@@ -378,7 +353,6 @@\n\n /\n Declaración de Privacidad\n /\n-Política de Privacidad de DashPay\n Este sitio web utiliza cookies para mejorar tu experiencia.\n Entendido\n Más información"
+  },
+  {
+    "path": "fa/downloads/index.html",
+    "locale": "fa",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "d477f537dbf5f405622620264727d8af4b593a9355e055cf3e01f042f391dbcb",
+    "dashdev_text_sha256": "483f96a17a9124ec6b50f33c909648aa2d0d7f69b2a817b4a5ce16e3b6ce8ab8",
+    "diff": "--- current-dash.dev/fa/download.html\n\n+++ supplied/fa/downloads/index.html\n\n@@ -1,36 +1,25 @@\n\n دانلود کیف پول موبایل دش | دش\n شروع کنید\n صفحه اصلی\n-دش‌پی\n کسب‌وکارها\n دانلودها\n خرید‌آنلاین\n کجا خرج کنیم؟\n-کیت تاجران\n نهادها\n نهادها\n معامله‌گران\n خدمات مالی\n قوانین و مقررات\n FastPass\n-توسعه‌دهندگان\n-توسعه‌دهندگان\n-Evolution\n-مستندات\n مشارکت\n ابزارها و ارائه‌دهندگان خدمات\n نقشه راه\n-راهنمای برند\n اجتماع\n اجتماع\n-تیم\n منابع یادگیری\n-ارتباط با ما\n انجمن\n مسترنُدها\n استخراج\n-تقویم\n-گفتگوهای رویدادها\n وبلاگ\n Language | فارسی\n English\n@@ -314,57 +303,40 @@\n\n به گفتگوها بپیوندید\n به شبکه‌های اجتماعی ما سر بزنید\n صفحه اصلی\n-دش‌پی\n کسب‌وکارها\n دانلودها\n خرید‌آنلاین\n کجا خرج کنیم؟\n-کیت تاجران\n نهادها\n معامله‌گران\n خدمات مالی\n قوانین و مقررات\n FastPass\n توسعه‌دهندگان\n-Evolution\n-مستندات\n مشارکت\n ابزارها و ارائه‌دهندگان خدمات\n نقشه راه\n-راهنمای برند\n اجتماع\n-تیم\n منابع یادگیری\n-ارتباط با ما\n انجمن\n مسترنُدها\n استخراج\n-تقویم\n-گفتگوهای رویدادها\n وبلاگ\n صفحه اصلی\n-دش‌پی\n کسب‌وکارها\n دانلودها\n خرید‌آنلاین\n کجا خرج کنیم؟\n-کیت تاجران\n نهادها\n معامله‌گران\n خدمات مالی\n قوانین و مقررات\n FastPass\n-توسعه‌دهندگان\n-Evolution\n-مستندات\n مشارکت\n ابزارها و ارائه‌دهندگان خدمات\n نقشه راه\n-راهنمای برند\n اجتماع\n-تیم\n منابع یادگیری\n-ارتباط با ما\n انجمن\n مسترنُدها\n استخراج\n@@ -378,7 +350,6 @@\n\n /\n بیانیه حریم خصوصی\n /\n-سیاست حریم خصوصی DashPay\n این وب‌سایت برای بهبود تجربه شما از کوکی‌ها استفاده می‌کند.\n Got it\n جزئیات"
+  },
+  {
+    "path": "fil/mga-download/index.html",
+    "locale": "fil",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "822bc73acc8617175a32d26f032976f0fd29b474b1201a94f2ef3bd55bf48c41",
+    "dashdev_text_sha256": "fe47fa3ab607225b73a20ec7a7ff3bec8f00b3f05899b651384063236fc33ae3",
+    "diff": "--- current-dash.dev/fil/download.html\n\n+++ supplied/fil/mga-download/index.html\n\n@@ -1,12 +1,10 @@\n\n I-download ang Dash Mobile Wallet | Dash\n Magsimula\n Home\n-Dash Wallet\n Mga Negosyo\n Mga Download\n Bumili Online\n Saan Gagastusin\n-Kit para sa mga Negosyante\n Mga Institusyon\n Mga Institusyon\n Mangangalakal\n@@ -15,22 +13,15 @@\n\n FastPass\n Mga Developer\n Mga Developer\n-Evolution\n-Dokumentasyon\n Nag-aambag\n Mga Nagbibigay at Kasangkapan\n Roadmap\n-Gabay sa Brand\n Komunidad\n Komunidad\n-Koponan\n Mga Mapagkukunan ng Pag-aaral\n-Kumonekta sa Amin\n Pagtitipon\n Mga Masternodes\n Pagmimina\n-Kalendaryo\n-Mga Chat ng Event\n Blog\n Language | Filipino\n English\n@@ -314,57 +305,41 @@\n\n SUMALI SA TALAKAYAN\n MAGING SOSYAL\n Home\n-Dash Wallet\n Mga Negosyo\n Mga Download\n Bumili Online\n Saan Gagastusin\n-Kit para sa mga Negosyante\n Mga Institusyon\n Mangangalakal\n Mga Serbisyong Pinansyal\n Regulasyon\n FastPass\n Mga Developer\n-Evolution\n-Dokumentasyon\n Nag-aambag\n Mga Nagbibigay at Kasangkapan\n Roadmap\n-Gabay sa Brand\n Komunidad\n-Koponan\n Mga Mapagkukunan ng Pag-aaral\n-Kumonekta sa Amin\n Pagtitipon\n Mga Masternodes\n Pagmimina\n-Kalendaryo\n-Mga Chat ng Event\n Blog\n Home\n-Dash Wallet\n Mga Negosyo\n Mga Download\n Bumili Online\n Saan Gagastusin\n-Kit para sa mga Negosyante\n Mga Institusyon\n Mangangalakal\n Mga Serbisyong Pinansyal\n Regulasyon\n FastPass\n Mga Developer\n-Evolution\n-Dokumentasyon\n Nag-aambag\n Mga Nagbibigay at Kasangkapan\n Roadmap\n-Gabay sa Brand\n Komunidad\n-Koponan\n Mga Mapagkukunan ng Pag-aaral\n-Kumonekta sa Amin\n Pagtitipon\n Mga Masternodes\n Pagmimina\n@@ -378,7 +353,6 @@\n\n /\n Pahayag ng Privacy\n /\n-Patakaran sa Privacy ng DashPay\n Gumagamit ang website na ito ng cookies upang mapabuti ang iyong karanasan.\n Naiintindihan Ko\n Mga Detalye"
+  },
+  {
+    "path": "fr/telechargements/index.html",
+    "locale": "fr",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "aa476ba2b45d7a19741835458e613982b7157ff16ad33e787bc16de738ef69ff",
+    "dashdev_text_sha256": "69342291b3f5347ae834fa4a440e8a68385b3bbb094743fd5507249b3c5c67e6",
+    "diff": "--- current-dash.dev/fr/download.html\n\n+++ supplied/fr/telechargements/index.html\n\n@@ -1,12 +1,10 @@\n\n Téléchargez le portefeuille mobile Dash | Dash\n Commencer\n Page d’accueil\n-Dash Wallet\n Professionnels\n Téléchargements\n Acheter en ligne\n Où dépenser\n-Kit Commerçant\n Institutions\n Institutions\n Traders\n@@ -15,22 +13,15 @@\n\n FastPass\n Développeurs\n Développeurs\n-Evolution\n-Documentation\n Contributions\n Fournisseurs et outils\n Feuille de route\n-Guide de Marque\n Communauté\n Communauté\n-Équipe\n Ressources d’apprentissage\n-Contactez-nous\n Forum\n Masternodes\n Minage\n-Calendrier\n-Chats d'Événements\n Blog\n Language | Français\n English\n@@ -314,57 +305,41 @@\n\n PARTICIPEZ AU DÉBAT\n RETROUVEZ-NOUS SUR LES RÉSEAUX SOCIAUX\n Page d’accueil\n-Dash Wallet\n Professionnels\n Téléchargements\n Acheter en ligne\n Où dépenser\n-Kit Commerçant\n Institutions\n Traders\n Services financiers\n Régulations\n FastPass\n Développeurs\n-Evolution\n-Documentation\n Contributions\n Fournisseurs et outils\n Feuille de route\n-Guide de Marque\n Communauté\n-Équipe\n Ressources d’apprentissage\n-Contactez-nous\n Forum\n Masternodes\n Minage\n-Calendrier\n-Chats d'Événements\n Blog\n Page d’accueil\n-Dash Wallet\n Professionnels\n Téléchargements\n Acheter en ligne\n Où dépenser\n-Kit Commerçant\n Institutions\n Traders\n Services financiers\n Régulations\n FastPass\n Développeurs\n-Evolution\n-Documentation\n Contributions\n Fournisseurs et outils\n Feuille de route\n-Guide de Marque\n Communauté\n-Équipe\n Ressources d’apprentissage\n-Contactez-nous\n Forum\n Masternodes\n Minage\n@@ -378,7 +353,6 @@\n\n /\n Déclaration de Confidentialité\n /\n-Politique de Confidentialité DashPay\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "it/downloads/index.html",
+    "locale": "it",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "03661b780ee91e64ad67dcf9e0ec80f084a0aec8994a71b158095b2c9ddd45bd",
+    "dashdev_text_sha256": "d776137181f54ff285e7a2b8b03274a837816c346ab442649f03513873f859e9",
+    "diff": "--- current-dash.dev/it/download.html\n\n+++ supplied/it/downloads/index.html\n\n@@ -1,36 +1,25 @@\n\n Download Dash Mobile Wallet | Dash\n Inizia da qui\n Home\n-Dash Wallet\n Commercianti\n Download\n Compra Online\n Dove spendere\n-Kit per Commercianti\n-Istituzioni\n-Istituzioni\n Traders\n Servizi Finanziari\n Normative\n FastPass\n Sviluppatori\n Sviluppatori\n-Evolution\n-Documentazione\n Contribuire\n Providers e strumenti\n Roadmap\n-Linee Guida del Brand\n Comunità\n Comunità\n-Team\n Risorse di apprendimento\n-Connettiti\n Forum\n Masternodes\n Mining\n-Calendario\n-Chat Eventi\n Blog\n Language | Italiano\n English\n@@ -314,57 +303,40 @@\n\n UNISCITI ALLA DISCUSSIONE\n ESSERE SOCIAL\n Home\n-Dash Wallet\n Commercianti\n Download\n Compra Online\n Dove spendere\n-Kit per Commercianti\n Istituzioni\n Traders\n Servizi Finanziari\n Normative\n FastPass\n Sviluppatori\n-Evolution\n-Documentazione\n Contribuire\n Providers e strumenti\n Roadmap\n-Linee Guida del Brand\n Comunità\n-Team\n Risorse di apprendimento\n-Connettiti\n Forum\n Masternodes\n Mining\n-Calendario\n-Chat Eventi\n Blog\n Home\n-Dash Wallet\n Commercianti\n Download\n Compra Online\n Dove spendere\n-Kit per Commercianti\n-Istituzioni\n Traders\n Servizi Finanziari\n Normative\n FastPass\n Sviluppatori\n-Evolution\n-Documentazione\n Contribuire\n Providers e strumenti\n Roadmap\n-Linee Guida del Brand\n Comunità\n-Team\n Risorse di apprendimento\n-Connettiti\n Forum\n Masternodes\n Mining\n@@ -378,7 +350,6 @@\n\n /\n Informativa sulla Privacy\n /\n-Informativa sulla Privacy di DashPay\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "ja/downloads/index.html",
+    "locale": "ja",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "09e0f0d71b64d4fbcec3a53e340710410ab77e99dc1857163a8934a8cbb0594a",
+    "dashdev_text_sha256": "738c26dfb34813700a1df60ba8f4e8edb9912886edb11e47a79f1d42b9c0a605",
+    "diff": "--- current-dash.dev/ja/download.html\n\n+++ supplied/ja/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n Dash Mobile Walletのダウンロード｜Dash\n はじめに\n ホームページ\n-DashPay\n ビジネス利用\n ダウンロード\n インターネットで購入\n 使える場所\n-加盟店キット\n 機関\n 機関\n トレーダー\n@@ -15,22 +13,15 @@\n\n FastPass\n 開発者\n 開発者\n-Evolution\n-ドキュメント\n 貢献\n プロバイダーとツール\n ロードマップ\n-ブランドガイドライン\n コミュニティ\n コミュニティ\n-チーム\n 学習のための資料集\n-つながる\n フォーラム\n マスターノード\n マイニング\n-カレンダー\n-イベントチャット\n ブログ\n Language | 日本語\n English\n@@ -314,57 +305,41 @@\n\n 議論に参加する\n 交流する\n ホームページ\n-DashPay\n ビジネス利用\n ダウンロード\n インターネットで購入\n 使える場所\n-加盟店キット\n 機関\n トレーダー\n ファイナンシャルサービス\n 法規制\n FastPass\n 開発者\n-Evolution\n-ドキュメント\n 貢献\n プロバイダーとツール\n ロードマップ\n-ブランドガイドライン\n コミュニティ\n-チーム\n 学習のための資料集\n-つながる\n フォーラム\n マスターノード\n マイニング\n-カレンダー\n-イベントチャット\n ブログ\n ホームページ\n-DashPay\n ビジネス利用\n ダウンロード\n インターネットで購入\n 使える場所\n-加盟店キット\n 機関\n トレーダー\n ファイナンシャルサービス\n 法規制\n FastPass\n 開発者\n-Evolution\n-ドキュメント\n 貢献\n プロバイダーとツール\n ロードマップ\n-ブランドガイドライン\n コミュニティ\n-チーム\n 学習のための資料集\n-つながる\n フォーラム\n マスターノード\n マイニング\n@@ -378,7 +353,6 @@\n\n /\n プライバシーポリシー\n /\n-DashPayプライバシーポリシー\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "ko/downloads/index.html",
+    "locale": "ko",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "80d947ff53ed6d3fc57e07c8173f00157d7ee4bf65635318b59491855cb52128",
+    "dashdev_text_sha256": "e148257aaca8a677055c3262e4585cbaf50d206ca7111e62aab712ff017cfd31",
+    "diff": "--- current-dash.dev/ko/download.html\n\n+++ supplied/ko/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n 대시 모바일 지갑을 다운로드하세요 | 대시\n 시작하기\n 홈페이지\n-대시페이\n 비즈니스\n 다운로드\n 온라인 구매\n 사용 장소\n-신규 가맹점 키트\n 기관\n 기관\n 트레이더\n@@ -15,22 +13,15 @@\n\n 패스트패스\n 개발자\n 개발자\n-Evolution\n-문서\n 기여\n 공급자 및 도구\n 로드맵\n-브랜드 가이드라인\n 커뮤니티\n 커뮤니티\n-팀\n 리소스 공부하기\n-소통하기\n 포럼\n 마스터노드\n 채굴\n-캘린더\n-이벤트 채팅\n Blog\n Language | 한국어\n English\n@@ -314,57 +305,41 @@\n\n 토론에 참여하세요\n 교류하세요\n 홈페이지\n-대시페이\n 비즈니스\n 다운로드\n 온라인 구매\n 사용 장소\n-신규 가맹점 키트\n 기관\n 트레이더\n 금융 서비스\n 규제\n 패스트패스\n 개발자\n-Evolution\n-문서\n 기여\n 공급자 및 도구\n 로드맵\n-브랜드 가이드라인\n 커뮤니티\n-팀\n 리소스 공부하기\n-소통하기\n 포럼\n 마스터노드\n 채굴\n-캘린더\n-이벤트 채팅\n Blog\n 홈페이지\n-대시페이\n 비즈니스\n 다운로드\n 온라인 구매\n 사용 장소\n-신규 가맹점 키트\n 기관\n 트레이더\n 금융 서비스\n 규제\n 패스트패스\n 개발자\n-Evolution\n-문서\n 기여\n 공급자 및 도구\n 로드맵\n-브랜드 가이드라인\n 커뮤니티\n-팀\n 리소스 공부하기\n-소통하기\n 포럼\n 마스터노드\n 채굴\n@@ -378,7 +353,6 @@\n\n /\n DCG 개인정보 보호 정책\n /\n-DashPay 개인정보 보호 정책\n 이 웹사이트는 사용자 경험을 개선하기 위해 쿠키를 사용합니다.\n 확인\n 자세히"
+  },
+  {
+    "path": "nl/downloads/index.html",
+    "locale": "nl",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "f44514ee717c508852a45cd8be09caf524ce9b1e4af9a40b7a6721f564f71dc9",
+    "dashdev_text_sha256": "18e750d7cc74a6c3a5103f4c3b5dfe5cc8955b4b0e782f565bec693c7ea67ae8",
+    "diff": "--- current-dash.dev/nl/download.html\n\n+++ supplied/nl/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n Download Dash Mobiele Wallet | Dash\n Aan de Slag\n Home\n-Dash Portemonnee\n Bedrijven\n Downloads\n Koop online\n Waar uit te geven\n-Nieuw Handelaarspakket\n Instellingen\n Instellingen\n Handelaren\n@@ -15,22 +13,13 @@\n\n FastPass\n Ontwikkelaars\n Ontwikkelaars\n-Evolution\n-Documentatie\n Bijdrage doen\n Leveranciers en hulpmiddelen\n Routekaart\n-Merkrichtlijnen\n-Gemeenschap\n-Gemeenschap\n-Team\n Leermiddelen\n-Neem Contact Op\n Forum\n Masternodes\n Mijnbouw\n-Kalender\n-Evenement Chats\n Blog\n Language | Nederlands\n English\n@@ -314,57 +303,40 @@\n\n NEEM DEEL AAN DE DISCUSSIE\n VIND ONS OP SOCIALE NETWERKEN\n Home\n-Dash Portemonnee\n Bedrijven\n Downloads\n Koop online\n Waar uit te geven\n-Nieuw Handelaarspakket\n Instellingen\n Handelaren\n Financiële diensten\n Regelgeving\n FastPass\n Ontwikkelaars\n-Evolution\n-Documentatie\n Bijdrage doen\n Leveranciers en hulpmiddelen\n Routekaart\n-Merkrichtlijnen\n Gemeenschap\n-Team\n Leermiddelen\n-Neem Contact Op\n Forum\n Masternodes\n Mijnbouw\n-Kalender\n-Evenement Chats\n Blog\n Home\n-Dash Portemonnee\n Bedrijven\n Downloads\n Koop online\n Waar uit te geven\n-Nieuw Handelaarspakket\n Instellingen\n Handelaren\n Financiële diensten\n Regelgeving\n FastPass\n Ontwikkelaars\n-Evolution\n-Documentatie\n Bijdrage doen\n Leveranciers en hulpmiddelen\n Routekaart\n-Merkrichtlijnen\n-Gemeenschap\n-Team\n Leermiddelen\n-Neem Contact Op\n Forum\n Masternodes\n Mijnbouw\n@@ -378,7 +350,6 @@\n\n /\n DCG Privacyverklaring\n /\n-DashPay Privacybeleid\n Deze website gebruikt cookies om uw ervaring te verbeteren.\n Begrepen\n Details"
+  },
+  {
+    "path": "pl/pliki-do-pobrania/index.html",
+    "locale": "pl",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "1d58b89f8748e34b4df9daff85241a2b89d44281d04ff055273dd6c091ac4be7",
+    "dashdev_text_sha256": "d0650a4b7f9490051b09591fb47a08772cf9498b2c70800bcb2d69a23bfe089b",
+    "diff": "--- current-dash.dev/pl/download.html\n\n+++ supplied/pl/pliki-do-pobrania/index.html\n\n@@ -1,12 +1,10 @@\n\n Ściągnij Portfel Mobilny Dash| Dash\n Zaczynaj\n Strona główna\n-Portfel Dash\n Przedsiębiorstwa\n Pobierz\n Kupuj Online\n Gdzie Wydać Dash\n-Zestaw dla Sprzedawców\n Instytucje\n Instytucje\n Maklerzy\n@@ -15,22 +13,15 @@\n\n FastPass\n Deweloperzy\n Deweloperzy\n-Evolution\n-Dokumentacja\n Pomoc w Rozwoju\n Dostawcy i Narzędzia\n Plan Rozwoju\n-Wytyczne Marki\n Społeczność\n Społeczność\n-Zespół\n Zasoby Edukacyjne\n-Dołącz do Nas\n Forum\n Masternody\n Górnictwo\n-Kalendarz\n-Czaty Wydarzeń\n Blog\n Language | Polski\n English\n@@ -314,57 +305,41 @@\n\n Przyłącz sie do dyskusji\n Bądź społeczny\n Strona główna\n-Portfel Dash\n Przedsiębiorstwa\n Pobierz\n Kupuj Online\n Gdzie Wydać Dash\n-Zestaw dla Sprzedawców\n Instytucje\n Maklerzy\n Usługi Finansowe\n Regulacje\n FastPass\n Deweloperzy\n-Evolution\n-Dokumentacja\n Pomoc w Rozwoju\n Dostawcy i Narzędzia\n Plan Rozwoju\n-Wytyczne Marki\n Społeczność\n-Zespół\n Zasoby Edukacyjne\n-Dołącz do Nas\n Forum\n Masternody\n Górnictwo\n-Kalendarz\n-Czaty Wydarzeń\n Blog\n Strona główna\n-Portfel Dash\n Przedsiębiorstwa\n Pobierz\n Kupuj Online\n Gdzie Wydać Dash\n-Zestaw dla Sprzedawców\n Instytucje\n Maklerzy\n Usługi Finansowe\n Regulacje\n FastPass\n Deweloperzy\n-Evolution\n-Dokumentacja\n Pomoc w Rozwoju\n Dostawcy i Narzędzia\n Plan Rozwoju\n-Wytyczne Marki\n Społeczność\n-Zespół\n Zasoby Edukacyjne\n-Dołącz do Nas\n Forum\n Masternody\n Górnictwo\n@@ -378,7 +353,6 @@\n\n /\n Polityka Prywatności\n /\n-Polityka Prywatności DashPay\n Ta strona uzywa plików cookies w celu poprawy jakości usług.\n Rozumiem\n Szczegóły"
+  },
+  {
+    "path": "pt-br/downloads/index.html",
+    "locale": "pt-br",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "d4d3cde61a86c0684b83d8d642cce1d88452bc290af1d90455395505a57294c2",
+    "dashdev_text_sha256": "0efb947738be57bd751efb9da2851c5d52fad6721359b50aab95ff44b9d5ca47",
+    "diff": "--- current-dash.dev/pt-br/download.html\n\n+++ supplied/pt-br/downloads/index.html\n\n@@ -1,12 +1,9 @@\n\n Faça o download da Carteira Móvel Dash | Dash\n Começar\n Página Inicial\n-Carteira Dash\n-Empresas\n Downloads\n Compre Online\n Onde gastar\n-Kit para Comerciantes\n Instituições\n Instituições\n Traders\n@@ -15,22 +12,15 @@\n\n FastPass\n Desenvolvedores\n Desenvolvedores\n-Evolution\n-Documentação\n Contribuindo\n Provedores e Ferramentas\n Roteiro\n-Diretrizes de Marca\n Comunidade\n Comunidade\n-Equipe\n Recursos de Aprendizagem\n-Conecte-se\n Fórum\n Masternodes\n Mineração\n-Calendário\n-Chats de Eventos\n Blog\n Language | Português\n English\n@@ -314,57 +304,39 @@\n\n JUNTE-SE À COMUNIDADE\n REDES SOCIAIS\n Página Inicial\n-Carteira Dash\n-Empresas\n Downloads\n Compre Online\n Onde gastar\n-Kit para Comerciantes\n Instituições\n Traders\n Serviços Financeiros\n Regulamentação\n FastPass\n Desenvolvedores\n-Evolution\n-Documentação\n Contribuindo\n Provedores e Ferramentas\n Roteiro\n-Diretrizes de Marca\n Comunidade\n-Equipe\n Recursos de Aprendizagem\n-Conecte-se\n Fórum\n Masternodes\n Mineração\n-Calendário\n-Chats de Eventos\n Blog\n Página Inicial\n-Carteira Dash\n-Empresas\n Downloads\n Compre Online\n Onde gastar\n-Kit para Comerciantes\n Instituições\n Traders\n Serviços Financeiros\n Regulamentação\n FastPass\n Desenvolvedores\n-Evolution\n-Documentação\n Contribuindo\n Provedores e Ferramentas\n Roteiro\n-Diretrizes de Marca\n Comunidade\n-Equipe\n Recursos de Aprendizagem\n-Conecte-se\n Fórum\n Masternodes\n Mineração\n@@ -378,7 +350,6 @@\n\n /\n Declaração de Privacidade\n /\n-Política de Privacidadee do DashPay\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "ru/download/index.html",
+    "locale": "ru",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "eed934d62689ed022579d7543a1eab52b4793fb387edda189566df40735f186b",
+    "dashdev_text_sha256": "ebb97b6941a44ef8001a480342866487dee331e9225d0b91903a748c9cbb640c",
+    "diff": "--- current-dash.dev/ru/download.html\n\n+++ supplied/ru/download/index.html\n\n@@ -1,12 +1,10 @@\n\n Скачать мобильный кошелёк Dash | Dash\n Начать\n Главная страница\n-DashPay\n Бизнесу\n Скачать\n Купить онлайн\n Где потратить\n-Набор для продавцов\n Организациям\n Организациям\n Трейдеры\n@@ -15,22 +13,15 @@\n\n FastPass\n Разработчикам\n Разработчикам\n-Evolution\n-Документация\n Внести свой вклад\n Провайдеры и инструменты\n Дорожная карта\n-Руководство по бренду\n Сообществу\n Сообществу\n-Команда\n Общая информация\n-Связаться с нами\n Форум\n Мастерноды\n Майнинг\n-Календарь\n-Чаты событий\n Blog\n Language | Русский\n English\n@@ -314,57 +305,41 @@\n\n Присоединяйтесь к обсуждениям\n Мы в социальных сетях\n Главная страница\n-DashPay\n Бизнесу\n Скачать\n Купить онлайн\n Где потратить\n-Набор для продавцов\n Организациям\n Трейдеры\n Финансовые услуги\n Регулирование\n FastPass\n Разработчикам\n-Evolution\n-Документация\n Внести свой вклад\n Провайдеры и инструменты\n Дорожная карта\n-Руководство по бренду\n Сообществу\n-Команда\n Общая информация\n-Связаться с нами\n Форум\n Мастерноды\n Майнинг\n-Календарь\n-Чаты событий\n Blog\n Главная страница\n-DashPay\n Бизнесу\n Скачать\n Купить онлайн\n Где потратить\n-Набор для продавцов\n Организациям\n Трейдеры\n Финансовые услуги\n Регулирование\n FastPass\n Разработчикам\n-Evolution\n-Документация\n Внести свой вклад\n Провайдеры и инструменты\n Дорожная карта\n-Руководство по бренду\n Сообществу\n-Команда\n Общая информация\n-Связаться с нами\n Форум\n Мастерноды\n Майнинг\n@@ -378,7 +353,6 @@\n\n /\n Заявление о конфиденциальности\n /\n-Политика конфиденциальности DashPay\n This website uses cookies to improve your experience.\n Got it\n Details"
+  },
+  {
+    "path": "th/downloads/index.html",
+    "locale": "th",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "ac40636ba0747e7cd0cc6af3bdb7efa12f92604213c0b6f022c5f9a3225d62be",
+    "dashdev_text_sha256": "c8843b61aed8a5862ad38394e22a1a9d9197d090c44a14ee4e4322b92d700517",
+    "diff": "--- current-dash.dev/th/download.html\n\n+++ supplied/th/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n ดาวน์โหลดกระเป๋าเงิน Dash ในโทรศัพท์มือถือ | Dash\n เริ่มต้นใช้งาน\n หน้าแรก\n-กระเป๋าเงิน Dash\n ธุรกิจ\n ดาวน์หลด\n ซื้อออนไลน์\n ใช้จ่ายที่ไหน\n-ชุดเครื่องมือร้านค้าใหม่\n องค์กรสำคัญต่างๆ\n องค์กรสำคัญต่างๆ\n เทรดเดอร์\n@@ -15,22 +13,15 @@\n\n FastPass\n นักพัฒนาระบบ\n นักพัฒนาระบบ\n-Evolution\n-เอกสาร\n ปัจจัยร่วม\n ผู้ให้บริการและเครื่องมือต่างๆ\n แผนกลยุทธ์\n-แนวทางแบรนด์\n ชุมชน\n ชุมชน\n-ทีมงาน\n แหล่งเรียนรู้\n-ติดต่อเรา\n ฟอรัม\n มาสเตอร์โหนด\n การขุด\n-ปฏิทิน\n-แชทกิจกรรม\n บล็อก\n Language | ไทย\n English\n@@ -314,57 +305,41 @@\n\n เข้าร่วมในการอภิปราย\n ติดตามเรา\n หน้าแรก\n-กระเป๋าเงิน Dash\n ธุรกิจ\n ดาวน์หลด\n ซื้อออนไลน์\n ใช้จ่ายที่ไหน\n-ชุดเครื่องมือร้านค้าใหม่\n องค์กรสำคัญต่างๆ\n เทรดเดอร์\n บริการทางการเงิน\n ข้อควบคุมบังคับ\n FastPass\n นักพัฒนาระบบ\n-Evolution\n-เอกสาร\n ปัจจัยร่วม\n ผู้ให้บริการและเครื่องมือต่างๆ\n แผนกลยุทธ์\n-แนวทางแบรนด์\n ชุมชน\n-ทีมงาน\n แหล่งเรียนรู้\n-ติดต่อเรา\n ฟอรัม\n มาสเตอร์โหนด\n การขุด\n-ปฏิทิน\n-แชทกิจกรรม\n บล็อก\n หน้าแรก\n-กระเป๋าเงิน Dash\n ธุรกิจ\n ดาวน์หลด\n ซื้อออนไลน์\n ใช้จ่ายที่ไหน\n-ชุดเครื่องมือร้านค้าใหม่\n องค์กรสำคัญต่างๆ\n เทรดเดอร์\n บริการทางการเงิน\n ข้อควบคุมบังคับ\n FastPass\n นักพัฒนาระบบ\n-Evolution\n-เอกสาร\n ปัจจัยร่วม\n ผู้ให้บริการและเครื่องมือต่างๆ\n แผนกลยุทธ์\n-แนวทางแบรนด์\n ชุมชน\n-ทีมงาน\n แหล่งเรียนรู้\n-ติดต่อเรา\n ฟอรัม\n มาสเตอร์โหนด\n การขุด\n@@ -378,7 +353,6 @@\n\n /\n นโยบายความเป็นส่วนตัวของ DCG\n /\n-นโยบายความเป็นส่วนตัวของ DashPay\n เว็บไซต์นี้ใช้คุกกี้เพื่อปรับปรุงประสบการณ์ของคุณ\n รับทราบ\n รายละเอียด"
+  },
+  {
+    "path": "tr/indirmeler/index.html",
+    "locale": "tr",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "0735d7f64db2e4dcbca73f1a7135986b2d09849b415f5f0c539b53c8bd2c6316",
+    "dashdev_text_sha256": "b2d02b5735f781a589c129335808fe3ad248a6d6b7f96a65f88bbaad20347829",
+    "diff": "--- current-dash.dev/tr/download.html\n\n+++ supplied/tr/indirmeler/index.html\n\n@@ -1,12 +1,10 @@\n\n Dash Mobil Cüzdanını İndirin | Dash\n Get Started\n Anasayfa\n-Dash Cüzdanı\n Kurumsal\n İndirmeler\n Çevrimiçi Satın Al\n Nerede Harcanır\n-Satici Kiti\n Kurumlar\n Kurumlar\n Traderlar\n@@ -15,22 +13,15 @@\n\n FastPass\n Geliştiriciler\n Geliştiriciler\n-Evolution\n-Dokumantasyon\n Katkıda Bulunma\n Sağlayıcılar ve Araçlar\n Yol Haritası\n-Marka Kilavuzu\n Topluluk\n Topluluk\n-Ekip\n Eğitim Kaynakları\n-Baglanti Kur\n Forum\n Ana Düğümler\n Madencilik\n-Takvim\n-Etkinlik Sohbetleri\n Blog\n Language | Türkçe\n English\n@@ -314,57 +305,41 @@\n\n SOHBETE KATIL\n SOSYAL OL\n Anasayfa\n-Dash Cüzdanı\n Kurumsal\n İndirmeler\n Çevrimiçi Satın Al\n Nerede Harcanır\n-Satici Kiti\n Kurumlar\n Traderlar\n Finansal Hizmetler\n Mevzuat\n FastPass\n Geliştiriciler\n-Evolution\n-Dokumantasyon\n Katkıda Bulunma\n Sağlayıcılar ve Araçlar\n Yol Haritası\n-Marka Kilavuzu\n Topluluk\n-Ekip\n Eğitim Kaynakları\n-Baglanti Kur\n Forum\n Ana Düğümler\n Madencilik\n-Takvim\n-Etkinlik Sohbetleri\n Blog\n Anasayfa\n-Dash Cüzdanı\n Kurumsal\n İndirmeler\n Çevrimiçi Satın Al\n Nerede Harcanır\n-Satici Kiti\n Kurumlar\n Traderlar\n Finansal Hizmetler\n Mevzuat\n FastPass\n Geliştiriciler\n-Evolution\n-Dokumantasyon\n Katkıda Bulunma\n Sağlayıcılar ve Araçlar\n Yol Haritası\n-Marka Kilavuzu\n Topluluk\n-Ekip\n Eğitim Kaynakları\n-Baglanti Kur\n Forum\n Ana Düğümler\n Madencilik\n@@ -378,7 +353,6 @@\n\n /\n Gizlilik Bildirimi\n /\n-DashPay Gizlilik Politikasi\n Bu web sitesi deneyiminizi iyilestirmek icin cerezler kullanmaktadir.\n Got it\n Detaylar"
+  },
+  {
+    "path": "uk/завантаження/index.html",
+    "locale": "uk",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "c4ae0b4e3648aea1b74307b2ca38e5bd2a3b9524a843df3407040c0172b9583e",
+    "dashdev_text_sha256": "5d0ba3f83de1df5689abc075ac113e5e91dc6e8cbdd680ce7d3703d9faa507ff",
+    "diff": "--- current-dash.dev/uk/download.html\n\n+++ supplied/uk/завантаження/index.html\n\n@@ -1,12 +1,10 @@\n\n Завантажити мобільний гаманець Dash | Dash\n Початок\n Головна\n-DashPay\n Бізнеси\n Завантаження\n Купити онлайн\n Де витратити\n-Набір для продавців\n Організаціям\n Організаціям\n Трейдери\n@@ -15,22 +13,15 @@\n\n FastPass\n Розробники\n Розробники\n-Evolution\n-Документація\n Сприяння розвитку\n Постачальники та інструменти\n Дорожня карта\n-Посібник бренду\n Спільнота\n Спільнота\n-Команда\n Навчальні ресурси\n-Зв'язатися з нами\n Форум\n Мастерноди\n Майнінг\n-Календар\n-Чати подій\n Блог\n Language | Українська\n English\n@@ -314,57 +305,41 @@\n\n Приєднуйтесь до обговорень\n Ми в соціальних мережах\n Головна\n-DashPay\n Бізнеси\n Завантаження\n Купити онлайн\n Де витратити\n-Набір для продавців\n Організаціям\n Трейдери\n Фінансові послуги\n Регуляція\n FastPass\n Розробники\n-Evolution\n-Документація\n Сприяння розвитку\n Постачальники та інструменти\n Дорожня карта\n-Посібник бренду\n Спільнота\n-Команда\n Навчальні ресурси\n-Зв'язатися з нами\n Форум\n Мастерноди\n Майнінг\n-Календар\n-Чати подій\n Блог\n Головна\n-DashPay\n Бізнеси\n Завантаження\n Купити онлайн\n Де витратити\n-Набір для продавців\n Організаціям\n Трейдери\n Фінансові послуги\n Регуляція\n FastPass\n Розробники\n-Evolution\n-Документація\n Сприяння розвитку\n Постачальники та інструменти\n Дорожня карта\n-Посібник бренду\n Спільнота\n-Команда\n Навчальні ресурси\n-Зв'язатися з нами\n Форум\n Мастерноди\n Майнінг\n@@ -378,7 +353,6 @@\n\n /\n Заява про конфіденційність\n /\n-Політика конфіденційності DashPay\n Цей вебсайт використовує файли cookie для покращення вашого досвіду.\n Зрозуміло\n Детальніше"
+  },
+  {
+    "path": "vi/tai-xuong/index.html",
+    "locale": "vi",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "597809d1f432b9eaead43eb4510bb2336d9f22630f0f50489684e0c6d387c89f",
+    "dashdev_text_sha256": "774fed8987864dc574b6769cd8591c6fdb635e86201678c6ef3e900574af7ac4",
+    "diff": "--- current-dash.dev/vi/download.html\n\n+++ supplied/vi/tai-xuong/index.html\n\n@@ -1,12 +1,10 @@\n\n Tải Ví Dash | Dash\n Bắt Đầu\n Trang chủ\n-Ví Dash Wallet\n Doanh nghiệp\n Tải xuống\n Mua trực tuyến\n Tiêu ở đâu\n-Bộ Công Cụ Thương Gia\n Các tổ chức\n Các tổ chức\n Người giao dịch\n@@ -15,22 +13,15 @@\n\n NhanhPass\n Nhà phát triển\n Nhà phát triển\n-Evolution\n-Tài Liệu\n Đóng góp\n Nhà cung cấp và công cụ\n Lộ trình\n-Hướng Dẫn Thương Hiệu\n Cộng đồng\n Cộng đồng\n-Đội Ngũ\n Tài liệu nghiên cứu\n-Kết Nối Với Chúng Tôi\n Diễn đàn\n Masternode\n Đào coin\n-Lịch\n-Trò Chuyện Sự Kiện\n Blog\n Language | Tiếng Việt\n English\n@@ -314,57 +305,41 @@\n\n THAM GIA THẢO LUẬN\n KẾT NỐI MẠNG XÃ HỘI\n Trang chủ\n-Ví Dash Wallet\n Doanh nghiệp\n Tải xuống\n Mua trực tuyến\n Tiêu ở đâu\n-Bộ Công Cụ Thương Gia\n Các tổ chức\n Người giao dịch\n Các dịch vụ tài chính\n Quy định\n NhanhPass\n Nhà phát triển\n-Evolution\n-Tài Liệu\n Đóng góp\n Nhà cung cấp và công cụ\n Lộ trình\n-Hướng Dẫn Thương Hiệu\n Cộng đồng\n-Đội Ngũ\n Tài liệu nghiên cứu\n-Kết Nối Với Chúng Tôi\n Diễn đàn\n Masternode\n Đào coin\n-Lịch\n-Trò Chuyện Sự Kiện\n Blog\n Trang chủ\n-Ví Dash Wallet\n Doanh nghiệp\n Tải xuống\n Mua trực tuyến\n Tiêu ở đâu\n-Bộ Công Cụ Thương Gia\n Các tổ chức\n Người giao dịch\n Các dịch vụ tài chính\n Quy định\n NhanhPass\n Nhà phát triển\n-Evolution\n-Tài Liệu\n Đóng góp\n Nhà cung cấp và công cụ\n Lộ trình\n-Hướng Dẫn Thương Hiệu\n Cộng đồng\n-Đội Ngũ\n Tài liệu nghiên cứu\n-Kết Nối Với Chúng Tôi\n Diễn đàn\n Masternode\n Đào coin\n@@ -378,7 +353,6 @@\n\n /\n Tuyên Bố Quyền Riêng Tư\n /\n-Chính Sách Quyền Riêng Tư DashPay\n Trang web này sử dụng cookie để cải thiện trải nghiệm của bạn.\n Đồng ý\n Chi tiết"
+  },
+  {
+    "path": "wp-content/uploads/dwt/dash-dev/assets/images/cwallet.webp",
+    "asset_equal": true,
+    "sha256": "ec47cb0a90e3dfe907f358b0b3f7f2a0c8e21fc42f50aa6c8922bc567ec7ef8f"
+  },
+  {
+    "path": "wp-content/uploads/dwt/dash-dev/assets/images/download-mobile.webp",
+    "asset_equal": true,
+    "sha256": "86714b356a2cc17cf3a36da6459ca0a45b87a265e811bfb1856c791935d225a8"
+  },
+  {
+    "path": "zh-hans/downloads/index.html",
+    "locale": "zh-hans",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "c67001b5258a7d3a61cd9f1c1c26619558562cd9666d2dcdc43b1eebb444abe8",
+    "dashdev_text_sha256": "ea3e5505b5079d6ebc908cc9fdec84ca865ab1fda2f1e2be213e1d6907a2fd88",
+    "diff": "--- current-dash.dev/zh-hans/download.html\n\n+++ supplied/zh-hans/downloads/index.html\n\n@@ -1,36 +1,26 @@\n\n Download Dash 移动端 Wallet | Dash\n 快速入门\n 主页\n-Dash钱包\n 企业用户\n 下载\n 在线购买\n 在哪使用\n-新商家工具包\n 机构\n 机构\n 交易者\n 金融服务\n 监管\n-FastPass\n 开发者\n 开发者\n-Evolution\n-文档\n 贡献\n 供应商和工具\n 路线图\n-品牌指南\n 社区\n 社区\n-团队\n 学习资源\n-联系我们\n 论坛\n 主节点\n 挖矿\n-日历\n-活动聊天\n 博客\n Language | 简体中文\n English\n@@ -314,57 +304,39 @@\n\n 加入讨论\n 参加活动\n 主页\n-Dash钱包\n 企业用户\n 下载\n 在线购买\n 在哪使用\n-新商家工具包\n 机构\n 交易者\n 金融服务\n 监管\n-FastPass\n 开发者\n-Evolution\n-文档\n 贡献\n 供应商和工具\n 路线图\n-品牌指南\n 社区\n-团队\n 学习资源\n-联系我们\n 论坛\n 主节点\n 挖矿\n-日历\n-活动聊天\n 博客\n 主页\n-Dash钱包\n 企业用户\n 下载\n 在线购买\n 在哪使用\n-新商家工具包\n 机构\n 交易者\n 金融服务\n 监管\n-FastPass\n 开发者\n-Evolution\n-文档\n 贡献\n 供应商和工具\n 路线图\n-品牌指南\n 社区\n-团队\n 学习资源\n-联系我们\n 论坛\n 主节点\n 挖矿\n@@ -378,7 +350,6 @@\n\n /\n DCG 隐私声明\n /\n-DashPay 隐私政策\n 本网站使用 Cookie 来改善您的体验。\n 知道了\n 详情"
+  },
+  {
+    "path": "zh-hant/downloads/index.html",
+    "locale": "zh-hant",
+    "all_visible_text_equal": false,
+    "all_external_anchor_urls_equal": true,
+    "supplied_text_sha256": "d25f512d3c4296e2ae1a041a1f39b72fc7569069531f77e918c1eb3a14e5bbfe",
+    "dashdev_text_sha256": "88b76ea69df7eecc64261cb0e1a1ef487fc24ac128a0dc87a2aa815e8bc50792",
+    "diff": "--- current-dash.dev/zh-hant/download.html\n\n+++ supplied/zh-hant/downloads/index.html\n\n@@ -1,12 +1,10 @@\n\n 下載達世幣手機錢包 |達世幣\n 開始使用\n 首頁\n-達世幣錢包\n 企業用戶\n 下載\n 在線購買\n 在哪使用\n-商家工具包\n 機構\n 機構\n 交易員\n@@ -15,23 +13,15 @@\n\n FastPass\n 開發人員\n 開發人員\n-Evolution\n-文件\n 貢獻\n 供應商和工具\n 路線圖\n-品牌指南\n 社區\n 社區\n-團隊\n 學習資源\n-聯繫我們\n 論壇\n 主節點\n 挖礦\n-行事曆\n-活動聊天\n-部落格\n Language | 繁體中文\n English\n Deutsch\n@@ -314,61 +304,43 @@\n\n 加入討論\n 參加活動\n 首頁\n-達世幣錢包\n 企業用戶\n 下載\n 在線購買\n 在哪使用\n-商家工具包\n 機構\n 交易員\n 金融服務\n 監管信息\n FastPass\n 開發人員\n-Evolution\n-文件\n 貢獻\n 供應商和工具\n 路線圖\n-品牌指南\n 社區\n-團隊\n 學習資源\n-聯繫我們\n 論壇\n 主節點\n 挖礦\n-行事曆\n-活動聊天\n-部落格\n 首頁\n-達世幣錢包\n 企業用戶\n 下載\n 在線購買\n 在哪使用\n-商家工具包\n 機構\n 交易員\n 金融服務\n 監管信息\n FastPass\n 開發人員\n-Evolution\n-文件\n 貢獻\n 供應商和工具\n 路線圖\n-品牌指南\n 社區\n-團隊\n 學習資源\n-聯繫我們\n 論壇\n 主節點\n 挖礦\n-部落格\n 聯繫支持\n 提供全面服務的人工支援台\n 訂閱\n@@ -378,7 +350,6 @@\n\n /\n 隱私聲明\n /\n-DashPay 隱私政策\n This website uses cookies to improve your experience.\n Got it\n Details"
+  }
+]
