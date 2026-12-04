@@ -80,3 +80,16 @@ scp -r overrides/. root@wp.dash.org:/root/static-overrides/
 - Some WPML flag images are stored in `/wp-content/uploads/flags/` outside the media library — the script copies these locally
 - Tag/category archive pages may 404 if the theme doesn't support them — empty files are cleaned up automatically
 - Hindi (`hi`) translations exist in WPML but are incomplete — these generate empty pages
+
+## Converted download release checks
+
+For owner-supplied, dash.dev-converted download pages, follow
+[the converted download verification procedure](docs/converted-download-verification.md).
+The default live-response policy is the v24.0.3 rule approved by Brian Foster:
+exact deployed source bytes, with only the established nginx metadata filter and
+one exact known Cloudflare injection permitted in response comparison copies
+(and an explicitly needed staging-to-live hostname rewrite). Staging, images,
+unrelated pages and explicit exact-byte contracts remain exact. Never regenerate
+converted downloads from WordPress or strip arbitrary content to obtain equality.
+
+Run the focused checks with `python3 -m unittest discover -s tests -v`.
